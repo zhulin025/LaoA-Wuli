@@ -635,3 +635,10 @@ td button:last-child,.log-actions button:first-child{color:#bd4141}
  #assignment{padding-block:9px}
  #assignment h3{margin-block:5px}
 }
+.lab-launch{margin:auto;text-align:center;display:grid;justify-items:center;gap:13px;color:#607698;font-size:14px}
+.lab-launch strong{color:#16304e;font-size:23px;font-weight:650;letter-spacing:.04em}
+.lab-launch button{color:#116ad1;padding-inline:4px}
+@media(prefers-reduced-motion:no-preference){
+ .lab-launch img{animation:lab-start 3s linear infinite}
+ @keyframes lab-start{to{transform:rotate(120deg)}}
+}
