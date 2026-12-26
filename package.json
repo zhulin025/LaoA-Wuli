@@ -1,0 +1,22 @@
+{
+  "name": "laoa-wuli",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": "24.x" },
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4173",
+    "build": "vite build && node scripts/offline.js",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test": "node --test",
+    "docs": "node scripts/book-index.js && node scripts/model-index.js"
+  },
+  "dependencies": {
+    "lucide": "^0.541.0",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "jsdom": "^27.4.0",
+    "vite": "8.4.6"
+  }
+}

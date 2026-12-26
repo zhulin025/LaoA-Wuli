@@ -1,0 +1,4507 @@
+{
+  "schemaVersion": "1.0",
+  "scope": "初中分科物理，2022年版课标。按人教修订版索引。编号关联为项目教学建议，非官方逐节对照。 P 为人教版课序，T 为项目实验台，S 为来源。活动中的 required 为课标第四主题编号，空值只表示没有独立对应的学生必做编号。",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "义务教育物理课程标准（2022年版）第四部分",
+      "url": "https://www.esph.com.cn/docs/2025-03/60a0fe4a92c8437a9a6032808610e662.pdf"
+    },
+    {
+      "id": "S2",
+      "title": "中小学实验教学基本目录（2023年版）第五部分",
+      "url": "https://www.ncet.edu.cn/u/cms/www/202311/241430136xjv.pdf#page=37"
+    },
+    {
+      "id": "S3",
+      "title": "人教社初中物理新教材介绍",
+      "url": "https://www.pep.com.cn/xw/zt/hd/12/xjcjs/cz/202409/t20240925_1995627.html"
+    },
+    {
+      "id": "S4",
+      "title": "八上目录核对",
+      "url": "https://jymxkt.com/rht_soft_updata/jiaocai/%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C-2024%E6%96%B0%E7%89%88%E6%9C%AC.pdf#page=6"
+    },
+    {
+      "id": "S5",
+      "title": "八下目录核对",
+      "url": "https://www.jiaocaixiazai.com/read/aec6de38-33d2-417a-bbdb-e39154a046a9.html"
+    },
+    {
+      "id": "S6",
+      "title": "九年级目录核对",
+      "url": "https://www.jiaocaixiazai.com/book/ed5f6a59-0cc5-47e9-adc3-0033711700ea.html"
+    },
+    {
+      "id": "S7",
+      "title": "教育部2024年教学用书目录第11页",
+      "url": "https://www.moe.gov.cn/srcsite/A26/s8001/202408/W020250418502592948423.pdf#page=11"
+    },
+    {
+      "id": "S8",
+      "title": "义务教育课程方案（2022年版）",
+      "url": "https://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582343217634.pdf#page=15"
+    },
+    {
+      "id": "S9",
+      "title": "教育部课程标准印发通知",
+      "url": "https://www.moe.gov.cn/srcsite/A26/s8001/202204/t20220420_619921.html"
+    },
+    {
+      "id": "S10",
+      "title": "教育部实验教学目录发布通知",
+      "url": "https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202311/t20231123_1091833.html"
+    }
+  ],
+  "editions": [
+    {
+      "label": "人教版",
+      "publisher": "人民教育出版社",
+      "editor": "彭前程",
+      "volumes": "八上、八下、九全",
+      "plan": "首版按修订目录逐节映射"
+    },
+    {
+      "label": "北师大版",
+      "publisher": "北京师范大学、北京师范大学出版社",
+      "editor": "郭玉英",
+      "volumes": "八上、八下、九全",
+      "plan": "按课标编号关联，再核对章节顺序"
+    },
+    {
+      "label": "北京教科院编",
+      "publisher": "北京教育科学研究院、北京师范大学出版社",
+      "editor": "李春密",
+      "volumes": "八全、九全",
+      "plan": "与北师大编写本分开建档"
+    },
+    {
+      "label": "苏科版",
+      "publisher": "江苏省中小学教学研究室、江苏凤凰科学技术出版社",
+      "editor": "刘炳昇",
+      "volumes": "八上、八下、九上、九下",
+      "plan": "第二套建议试点，验证分册和顺序差异"
+    },
+    {
+      "label": "教科版",
+      "publisher": "教育科学出版社",
+      "editor": "吴祖仁",
+      "volumes": "八上、八下、九上、九下",
+      "plan": "依当地用书核对单元"
+    },
+    {
+      "label": "沪科版",
+      "publisher": "上海科学技术出版社",
+      "editor": "廖伯琴",
+      "volumes": "八全、九全",
+      "plan": "注意与五四学制本区分"
+    },
+    {
+      "label": "沪粤版",
+      "publisher": "上海科学技术出版社、广东教育出版社",
+      "editor": "束炳如、何润伟",
+      "volumes": "八上、八下、九上、九下",
+      "plan": "按实验器材与术语做适配"
+    },
+    {
+      "label": "五四学制·鲁科",
+      "publisher": "人民教育出版社、山东科学技术出版社",
+      "editor": "满宝元",
+      "volumes": "八上、八下、九上、九下",
+      "plan": "学制单列，增补前置知识检查"
+    },
+    {
+      "label": "五四学制·沪科",
+      "publisher": "上海科学技术出版社",
+      "editor": "高景",
+      "volumes": "八上、八下、九上、九下",
+      "plan": "与廖伯琴主编本分开建档"
+    },
+    {
+      "label": "人教大字版",
+      "publisher": "人民教育出版社、中国盲文出版社",
+      "editor": "彭前程",
+      "volumes": "八上、八下",
+      "plan": "此目录所列范围。优先适配字号与对比度"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "P0.0",
+      "book": "八上",
+      "source": "S4",
+      "chapter": 0,
+      "chapterTitle": "导入",
+      "section": 0,
+      "title": "科学探索入门",
+      "points": [
+        "现象与问题",
+        "猜想",
+        "变量",
+        "记录",
+        "论证与交流"
+      ],
+      "task": "比较等长摆不同振幅的计时方案，找出多改的变量",
+      "question": "怎样用数据区分猜测和结论？",
+      "standardIds": [
+        "2.1.3",
+        "2.2.1"
+      ],
+      "lab": null,
+      "type": "导学",
+      "associationNote": "导入采用项目设计的示例，不计入92节。",
+      "activities": []
+    },
+    {
+      "id": "P1.1",
+      "book": "八上",
+      "source": "S4",
+      "chapter": 1,
+      "chapterTitle": "机械运动",
+      "section": 1,
+      "title": "测长度和时间",
+      "points": [
+        "单位换算",
+        "量程",
+        "分度值",
+        "估读",
+        "误差和多次测量"
+      ],
+      "task": "用缺角尺测卡片，换起点再量，用秒表计多周期",
+      "question": "尺的零线磨掉还能量吗？",
+      "standardIds": [
+        "2.2.1",
+        "4.1.4"
+      ],
+      "lab": "T04",
+      "type": "实验台",
+      "activities": [
+        16,
+        17
+      ]
+    },
+    {
+      "id": "P1.2",
+      "book": "八上",
+      "source": "S4",
+      "chapter": 1,
+      "chapterTitle": "机械运动",
+      "section": 2,
+      "title": "参照物与运动",
+      "points": [
+        "位置变化",
+        "机械运动",
+        "运动和静止的相对性"
+      ],
+      "task": "同速列车并行，切换站台和车内观察者",
+      "question": "同一个乘客怎样既静止又运动？",
+      "standardIds": [
+        "2.1.1",
+        "2.1.3"
+      ],
+      "lab": null,
+      "type": "情境",
+      "activities": []
+    },
+    {
+      "id": "P1.3",
+      "book": "八上",
+      "source": "S4",
+      "chapter": 1,
+      "chapterTitle": "机械运动",
+      "section": 3,
+      "title": "速度与图像",
+      "points": [
+        "路程",
+        "时间",
+        "v=s/t",
+        "匀速直线运动",
+        "平均速度",
+        "单位换算"
+      ],
+      "task": "叠加两车路程时间图，比较相同时间的路程",
+      "question": "路程图上的水平线表示什么？",
+      "standardIds": [
+        "2.2.2"
+      ],
+      "lab": null,
+      "type": "图表",
+      "activities": []
+    },
+    {
+      "id": "P1.4",
+      "book": "八上",
+      "source": "S4",
+      "chapter": 1,
+      "chapterTitle": "机械运动",
+      "section": 4,
+      "title": "斜面测速",
+      "points": [
+        "同段路程与用时",
+        "分段和全程平均速度"
+      ],
+      "task": "移动计时线，依次测上段、下段和全程",
+      "question": "两段平均速度能直接求算术平均吗？",
+      "standardIds": [
+        "2.2.2",
+        "4.1.5"
+      ],
+      "lab": "T04",
+      "type": "实验台",
+      "activities": [
+        18
+      ]
+    },
+    {
+      "id": "P2.1",
+      "book": "八上",
+      "source": "S4",
+      "chapter": 2,
+      "chapterTitle": "声现象",
+      "section": 1,
+      "title": "发声和传声",
+      "points": [
+        "振动",
+        "介质",
+        "真空",
+        "声速",
+        "回声"
+      ],
+      "task": "音叉触球，模拟抽气前后振动与传声的区别",
+      "question": "看见振动就一定能听到声音吗？",
+      "standardIds": [
+        "2.3.1"
+      ],
+      "lab": null,
+      "type": "三维",
+      "activities": [
+        33,
+        34
+      ]
+    },
+    {
+      "id": "P2.2",
+      "book": "八上",
+      "source": "S4",
+      "chapter": 2,
+      "chapterTitle": "声现象",
+      "section": 2,
+      "title": "声音的三个特征",
+      "points": [
+        "频率与音调",
+        "振幅与响度",
+        "波形与音色",
+        "听觉范围"
+      ],
+      "task": "分别调频率和振幅，冻结同一时窗比波形",
+      "question": "振幅变大，音调也会变高吗？",
+      "standardIds": [
+        "2.3.2"
+      ],
+      "lab": null,
+      "type": "图表",
+      "activities": [
+        35
+      ]
+    },
+    {
+      "id": "P2.3",
+      "book": "八上",
+      "source": "S4",
+      "chapter": 2,
+      "chapterTitle": "声现象",
+      "section": 3,
+      "title": "声的应用",
+      "points": [
+        "传递信息和能量",
+        "超声与次声",
+        "回声测距"
+      ],
+      "task": "从发射和回波的时间差估算水深",
+      "question": "为什么要把传播总路程除以二？",
+      "standardIds": [
+        "2.3.2"
+      ],
+      "lab": null,
+      "type": "情境",
+      "activities": []
+    },
+    {
+      "id": "P2.4",
+      "book": "八上",
+      "source": "S4",
+      "chapter": 2,
+      "chapterTitle": "声现象",
+      "section": 4,
+      "title": "减弱噪声",
+      "points": [
+        "声源",
+        "传播路径",
+        "接收端",
+        "声级与影响"
+      ],
+      "task": "在道路与教室之间尝试三类降噪措施",
+      "question": "隔声屏障作用在哪个环节？",
+      "standardIds": [
+        "2.3.2",
+        "5.1.2"
+      ],
+      "lab": null,
+      "type": "情境",
+      "activities": []
+    },
+    {
+      "id": "P2.5",
+      "book": "八上",
+      "source": "S4",
+      "chapter": 2,
+      "chapterTitle": "声现象",
+      "section": 5,
+      "title": "隔声房间",
+      "points": [
+        "材料",
+        "密闭性",
+        "公平比较",
+        "降噪证据"
+      ],
+      "task": "固定声源和测点，提交房间剖面及前后测量表",
+      "question": "改变测点后还能公平比较吗？",
+      "standardIds": [
+        "2.3.2",
+        "5.1.1",
+        "5.2.2"
+      ],
+      "lab": null,
+      "type": "实践",
+      "activities": []
+    },
+    {
+      "id": "P3.1",
+      "book": "八上",
+      "source": "S4",
+      "chapter": 3,
+      "chapterTitle": "物态变化",
+      "section": 1,
+      "title": "温度和温度计",
+      "points": [
+        "冷热程度",
+        "摄氏温标",
+        "液体热胀冷缩",
+        "量程与读数"
+      ],
+      "task": "辨别三态，给水测温，比较视差与碰壁影响，讨论热岛测点",
+      "question": "示数还在变化时能记录吗？",
+      "standardIds": [
+        "1.1.1",
+        "1.1.2",
+        "4.1.3"
+      ],
+      "lab": "T05",
+      "type": "实验台",
+      "activities": [
+        1
+      ]
+    },
+    {
+      "id": "P3.2",
+      "book": "八上",
+      "source": "S4",
+      "chapter": 3,
+      "chapterTitle": "物态变化",
+      "section": 2,
+      "title": "熔化与凝固",
+      "points": [
+        "晶体与非晶体",
+        "熔点",
+        "凝固点",
+        "吸放热",
+        "温度曲线"
+      ],
+      "task": "对比冰与蜡的温度和形态，圈出共存区间",
+      "question": "温度不变时是否仍可吸热？",
+      "standardIds": [
+        "1.1.3"
+      ],
+      "lab": null,
+      "type": "图表",
+      "activities": [
+        2
+      ]
+    },
+    {
+      "id": "P3.3",
+      "book": "八上",
+      "source": "S4",
+      "chapter": 3,
+      "chapterTitle": "物态变化",
+      "section": 3,
+      "title": "汽化与液化",
+      "points": [
+        "蒸发条件",
+        "沸腾与气压",
+        "沸点",
+        "液化",
+        "吸放热"
+      ],
+      "task": "调功率和气压，观察气泡、温度曲线和杯口白雾",
+      "question": "加大火力一定能提高沸点吗？",
+      "standardIds": [
+        "1.1.3",
+        "4.2.1"
+      ],
+      "lab": "T05",
+      "type": "实验台",
+      "activities": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P3.4",
+      "book": "八上",
+      "source": "S4",
+      "chapter": 3,
+      "chapterTitle": "物态变化",
+      "section": 4,
+      "title": "升华与凝华",
+      "points": [
+        "固气转化",
+        "吸放热",
+        "霜与雾的区别",
+        "水循环"
+      ],
+      "task": "拖动水滴经历蒸发、凝结、结冰等路径",
+      "question": "霜和露分别从哪种状态变来？",
+      "standardIds": [
+        "1.1.3",
+        "1.1.4"
+      ],
+      "lab": null,
+      "type": "情境",
+      "activities": [
+        3
+      ]
+    },
+    {
+      "id": "P3.5",
+      "book": "八上",
+      "source": "S4",
+      "chapter": 3,
+      "chapterTitle": "物态变化",
+      "section": 5,
+      "title": "厨房里的物态变化",
+      "points": [
+        "蒸发冷却",
+        "蒸汽液化",
+        "凝结水回收",
+        "节水"
+      ],
+      "task": "追踪锅盖水滴和热量去向，结合本地用水数据提出节水建议",
+      "question": "哪里能看见水蒸气变成的小液滴？",
+      "standardIds": [
+        "1.1.3",
+        "1.1.4",
+        "5.1.1"
+      ],
+      "lab": null,
+      "type": "实践",
+      "activities": []
+    },
+    {
+      "id": "P4.1",
+      "book": "八上",
+      "source": "S4",
+      "chapter": 4,
+      "chapterTitle": "光现象",
+      "section": 1,
+      "title": "光怎样传播",
+      "points": [
+        "光源",
+        "同种均匀介质",
+        "影",
+        "小孔成像",
+        "光速"
+      ],
+      "task": "改变孔屏距离，跟踪物体顶端和底端发出的光",
+      "question": "为什么小孔成的是倒像？",
+      "standardIds": [
+        "2.3.3",
+        "2.4.6"
+      ],
+      "lab": null,
+      "type": "光路",
+      "associationNote": "直线传播属于教材铺垫，折反射及电磁波速度属邻近主题。",
+      "activities": []
+    },
+    {
+      "id": "P4.2",
+      "book": "八上",
+      "source": "S4",
+      "chapter": 4,
+      "chapterTitle": "光现象",
+      "section": 2,
+      "title": "反射规律",
+      "points": [
+        "法线",
+        "入射角",
+        "反射角",
+        "三线共面",
+        "可逆性",
+        "漫反射"
+      ],
+      "task": "转动光源和折页板，读角并反向验证",
+      "question": "角度该从镜面还是法线量起？",
+      "standardIds": [
+        "2.3.3",
+        "4.2.6"
+      ],
+      "lab": "T06",
+      "type": "实验台",
+      "activities": [
+        36
+      ]
+    },
+    {
+      "id": "P4.3",
+      "book": "八上",
+      "source": "S4",
+      "chapter": 4,
+      "chapterTitle": "光现象",
+      "section": 3,
+      "title": "镜中的像",
+      "points": [
+        "等大",
+        "等距",
+        "对称",
+        "虚像",
+        "替代法"
+      ],
+      "task": "拖动镜后替代物至重合，再用光屏验证",
+      "question": "人靠近镜子，像的实际大小变了吗？",
+      "standardIds": [
+        "2.3.4",
+        "4.2.7"
+      ],
+      "lab": "T06",
+      "type": "实验台",
+      "activities": [
+        38
+      ]
+    },
+    {
+      "id": "P4.4",
+      "book": "八上",
+      "source": "S4",
+      "chapter": 4,
+      "chapterTitle": "光现象",
+      "section": 4,
+      "title": "介质边界的折射",
+      "points": [
+        "折射方向",
+        "垂直入射",
+        "光路可逆",
+        "视深"
+      ],
+      "task": "切换空气和水，反向延长进入眼睛的光线",
+      "question": "斜看池底为什么觉得浅？",
+      "standardIds": [
+        "2.3.3"
+      ],
+      "lab": null,
+      "type": "光路",
+      "activities": [
+        37
+      ]
+    },
+    {
+      "id": "P4.5",
+      "book": "八上",
+      "source": "S4",
+      "chapter": 4,
+      "chapterTitle": "光现象",
+      "section": 5,
+      "title": "色散与色光混合",
+      "points": [
+        "白光光谱",
+        "三原色",
+        "红外与紫外"
+      ],
+      "task": "先过棱镜分光，再调三束色光叠加",
+      "question": "混合色光和混合颜料相同吗？",
+      "standardIds": [
+        "2.3.6",
+        "2.4.6"
+      ],
+      "lab": null,
+      "type": "光路",
+      "activities": [
+        42,
+        43
+      ]
+    },
+    {
+      "id": "P5.1",
+      "book": "八上",
+      "source": "S4",
+      "chapter": 5,
+      "chapterTitle": "透镜及其应用",
+      "section": 1,
+      "title": "凸透镜与凹透镜",
+      "points": [
+        "主光轴",
+        "光心",
+        "焦点",
+        "焦距",
+        "会聚与发散"
+      ],
+      "task": "交换镜片，用平行光找焦点或虚焦点",
+      "question": "怎样判断透镜使一束光更会聚？",
+      "standardIds": [
+        "2.3.5"
+      ],
+      "lab": null,
+      "type": "光路",
+      "activities": []
+    },
+    {
+      "id": "P5.2",
+      "book": "八上",
+      "source": "S4",
+      "chapter": 5,
+      "chapterTitle": "透镜及其应用",
+      "section": 2,
+      "title": "相机、投影和放大镜",
+      "points": [
+        "实像和虚像",
+        "放大缩小",
+        "正倒",
+        "物距"
+      ],
+      "task": "切换相机暗箱、投影和人眼观察位置",
+      "question": "哪种像可以落在屏上？",
+      "standardIds": [
+        "2.3.5"
+      ],
+      "lab": null,
+      "type": "剖面",
+      "activities": [
+        40
+      ]
+    },
+    {
+      "id": "P5.3",
+      "book": "八上",
+      "source": "S4",
+      "chapter": 5,
+      "chapterTitle": "透镜及其应用",
+      "section": 3,
+      "title": "凸透镜成像",
+      "points": [
+        "共轴调节",
+        "物距",
+        "像距",
+        "焦距",
+        "一倍与二倍焦距分区"
+      ],
+      "task": "移动物与屏，对焦后记录像的位置、大小和正倒",
+      "question": "屏上无清晰像就说明是虚像吗？",
+      "standardIds": [
+        "2.3.5",
+        "4.2.8"
+      ],
+      "lab": "T01",
+      "type": "实验台",
+      "activities": [
+        39
+      ]
+    },
+    {
+      "id": "P5.4",
+      "book": "八上",
+      "source": "S4",
+      "chapter": 5,
+      "chapterTitle": "透镜及其应用",
+      "section": 4,
+      "title": "眼睛与视力矫正",
+      "points": [
+        "晶状体调节",
+        "视网膜",
+        "近视与远视的矫正"
+      ],
+      "task": "改变眼球模型参数，选镜片将像移回视网膜",
+      "question": "成像落在视网膜前应选哪类透镜？",
+      "standardIds": [
+        "2.3.5",
+        "5.1.2"
+      ],
+      "lab": null,
+      "type": "剖面",
+      "activities": [
+        41
+      ]
+    },
+    {
+      "id": "P5.5",
+      "book": "八上",
+      "source": "S4",
+      "chapter": 5,
+      "chapterTitle": "透镜及其应用",
+      "section": 5,
+      "title": "自制望远镜",
+      "points": [
+        "物镜与目镜",
+        "视角",
+        "天文观测",
+        "从微观到宇宙的尺度"
+      ],
+      "task": "调两镜间距，提交光路与观测结果，比较古今望远镜和天体尺度",
+      "question": "哪一片镜先形成实像？",
+      "standardIds": [
+        "2.3.5",
+        "1.3.3",
+        "1.3.4",
+        "5.2.2",
+        "5.3.3"
+      ],
+      "lab": null,
+      "type": "实践",
+      "activities": []
+    },
+    {
+      "id": "P6.1",
+      "book": "八上",
+      "source": "S4",
+      "chapter": 6,
+      "chapterTitle": "质量与密度",
+      "section": 1,
+      "title": "质量与天平",
+      "points": [
+        "质量",
+        "单位",
+        "估测",
+        "调平",
+        "游码",
+        "差量法"
+      ],
+      "task": "空盘调平，分别称物块和液体，保留两次示数",
+      "question": "称量过程中还能调平衡螺母吗？",
+      "standardIds": [
+        "1.2.2",
+        "4.1.1"
+      ],
+      "lab": "T07",
+      "type": "实验台",
+      "activities": [
+        10
+      ]
+    },
+    {
+      "id": "P6.2",
+      "book": "八上",
+      "source": "S4",
+      "chapter": 6,
+      "chapterTitle": "质量与密度",
+      "section": 2,
+      "title": "密度的含义",
+      "points": [
+        "同种物质的质量体积比",
+        "ρ=m/V",
+        "单位",
+        "图像"
+      ],
+      "task": "逐次增加同种材料体积，在 m–V 图上对比斜率",
+      "question": "切掉一半后密度会变吗？",
+      "standardIds": [
+        "1.2.3"
+      ],
+      "lab": null,
+      "type": "图表",
+      "activities": [
+        11
+      ]
+    },
+    {
+      "id": "P6.3",
+      "book": "八上",
+      "source": "S4",
+      "chapter": 6,
+      "chapterTitle": "质量与密度",
+      "section": 3,
+      "title": "固体与液体测密度",
+      "points": [
+        "量筒",
+        "弯月面",
+        "排水法",
+        "差量法",
+        "误差方向"
+      ],
+      "task": "测石块与盐水，模拟气泡附着和容器残液",
+      "question": "体积偏大时计算密度怎样偏？",
+      "standardIds": [
+        "1.2.2",
+        "1.2.3",
+        "4.1.2"
+      ],
+      "lab": "T07",
+      "type": "实验台",
+      "activities": [
+        12
+      ]
+    },
+    {
+      "id": "P6.4",
+      "book": "八上",
+      "source": "S4",
+      "chapter": 6,
+      "chapterTitle": "质量与密度",
+      "section": 4,
+      "title": "用密度解决问题",
+      "points": [
+        "估算质量和体积",
+        "物质鉴别",
+        "温度影响",
+        "材料选择"
+      ],
+      "task": "比较空心和实心样品，结合导热性选锅体与把手，讨论材料演变",
+      "question": "仅凭密度相近能确定同一种材料吗？",
+      "standardIds": [
+        "1.2.1",
+        "1.2.3",
+        "1.2.4",
+        "5.3.2"
+      ],
+      "lab": null,
+      "type": "情境",
+      "activities": []
+    },
+    {
+      "id": "P7.1",
+      "book": "八下",
+      "source": "S5",
+      "chapter": 7,
+      "chapterTitle": "力",
+      "section": 1,
+      "title": "力和它的作用",
+      "points": [
+        "物体间相互作用",
+        "三要素",
+        "形变与运动状态改变",
+        "力的示意图"
+      ],
+      "task": "拖动门上的施力点，改变力的方向，给受力物画箭头",
+      "question": "相互作用的两个力画在哪两个物体上？",
+      "standardIds": [
+        "2.2.3",
+        "2.2.4"
+      ],
+      "lab": null,
+      "type": "三维",
+      "activities": [
+        19,
+        20
+      ]
+    },
+    {
+      "id": "P7.2",
+      "book": "八下",
+      "source": "S5",
+      "chapter": 7,
+      "chapterTitle": "力",
+      "section": 2,
+      "title": "弹力与测力计",
+      "points": [
+        "弹性形变",
+        "弹性限度",
+        "弹力方向",
+        "调零与量程"
+      ],
+      "task": "换弹簧并逐级加挂钩码，沿轴拉动和读数",
+      "question": "为什么超过量程后不能继续读数？",
+      "standardIds": [
+        "1.2.1",
+        "2.2.3",
+        "2.2.4",
+        "4.1.6"
+      ],
+      "lab": "T08",
+      "type": "实验台",
+      "activities": [
+        6,
+        22
+      ]
+    },
+    {
+      "id": "P7.3",
+      "book": "八下",
+      "source": "S5",
+      "chapter": 7,
+      "chapterTitle": "力",
+      "section": 3,
+      "title": "重力",
+      "points": [
+        "地球吸引",
+        "G=mg",
+        "重心",
+        "竖直向下"
+      ],
+      "task": "称不同质量物块并作 G–m 图，转斜面看铅垂线",
+      "question": "重力方向总垂直于接触面吗？",
+      "standardIds": [
+        "2.2.3",
+        "2.2.4"
+      ],
+      "lab": null,
+      "type": "三维",
+      "activities": []
+    },
+    {
+      "id": "P8.1",
+      "book": "八下",
+      "source": "S5",
+      "chapter": 8,
+      "chapterTitle": "运动和力",
+      "section": 1,
+      "title": "阻力、惯性和运动",
+      "points": [
+        "同高释放",
+        "阻力与滑行距离",
+        "理想化推理",
+        "牛顿第一定律",
+        "惯性"
+      ],
+      "task": "同一小车换平面，比较距离后推演无阻力极限",
+      "question": "运动的车停下是因为推力用完了吗？",
+      "standardIds": [
+        "2.2.5",
+        "5.1.2"
+      ],
+      "lab": null,
+      "type": "三维",
+      "activities": [
+        24,
+        25
+      ]
+    },
+    {
+      "id": "P8.2",
+      "book": "八下",
+      "source": "S5",
+      "chapter": 8,
+      "chapterTitle": "运动和力",
+      "section": 2,
+      "title": "二力平衡",
+      "points": [
+        "静止或匀速直线",
+        "同体",
+        "等大",
+        "反向",
+        "共线"
+      ],
+      "task": "扭转两端牵引的薄卡片，或改变一端钩码数",
+      "question": "等大反向为什么仍可能转动？",
+      "standardIds": [
+        "2.2.4"
+      ],
+      "lab": null,
+      "type": "三维",
+      "activities": [
+        23
+      ]
+    },
+    {
+      "id": "P8.3",
+      "book": "八下",
+      "source": "S5",
+      "chapter": 8,
+      "chapterTitle": "运动和力",
+      "section": 3,
+      "title": "摩擦力",
+      "points": [
+        "静摩擦与滑动摩擦",
+        "相对运动",
+        "压力",
+        "粗糙程度",
+        "增减摩擦"
+      ],
+      "task": "水平匀速拉木块，只改砝码或材料，截取稳定读数",
+      "question": "什么时候可以用拉力代替摩擦力的大小？",
+      "standardIds": [
+        "2.2.3",
+        "2.2.4",
+        "4.2.2"
+      ],
+      "lab": "T08",
+      "type": "实验台",
+      "activities": [
+        21
+      ]
+    },
+    {
+      "id": "P8.4",
+      "book": "八下",
+      "source": "S5",
+      "chapter": 8,
+      "chapterTitle": "运动和力",
+      "section": 4,
+      "title": "同线二力的合成",
+      "points": [
+        "力的等效替代",
+        "同向相加",
+        "反向相减",
+        "合力方向"
+      ],
+      "task": "先用两根绳拉弹簧，再用一个力达到相同伸长",
+      "question": "合力为零，物体一定静止吗？",
+      "standardIds": [
+        "2.2.4",
+        "2.2.5"
+      ],
+      "lab": null,
+      "type": "图解",
+      "activities": []
+    },
+    {
+      "id": "P9.1",
+      "book": "八下",
+      "source": "S5",
+      "chapter": 9,
+      "chapterTitle": "压强",
+      "section": 1,
+      "title": "压力与压强",
+      "points": [
+        "压力方向",
+        "受力面积",
+        "p=F/S",
+        "帕斯卡",
+        "增压与减压"
+      ],
+      "task": "翻转砖块，保持压力不变看海绵凹陷",
+      "question": "压力相同，为什么痕迹会不同？",
+      "standardIds": [
+        "2.2.7"
+      ],
+      "lab": null,
+      "type": "三维",
+      "activities": [
+        27
+      ]
+    },
+    {
+      "id": "P9.2",
+      "book": "八下",
+      "source": "S5",
+      "chapter": 9,
+      "chapterTitle": "压强",
+      "section": 2,
+      "title": "液体内部的压强",
+      "points": [
+        "深度",
+        "密度",
+        "各方向压强",
+        "p=ρgh",
+        "连通器"
+      ],
+      "task": "移动和旋转探头，换液体观察 U 形管高度差",
+      "question": "深度应从容器底还是自由液面量？",
+      "standardIds": [
+        "2.2.8",
+        "4.2.3"
+      ],
+      "lab": "T09",
+      "type": "实验台",
+      "activities": [
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "id": "P9.3",
+      "book": "八下",
+      "source": "S5",
+      "chapter": 9,
+      "chapterTitle": "压强",
+      "section": 3,
+      "title": "大气压",
+      "points": [
+        "大气压存在",
+        "气压测量",
+        "海拔与气压",
+        "沸点变化"
+      ],
+      "task": "调外界气压，比较吸盘和饮管内外的压强",
+      "question": "饮料是怎样进入吸管的？",
+      "standardIds": [
+        "2.2.8",
+        "1.1.3"
+      ],
+      "lab": null,
+      "type": "剖面",
+      "activities": []
+    },
+    {
+      "id": "P9.4",
+      "book": "八下",
+      "source": "S5",
+      "chapter": 9,
+      "chapterTitle": "压强",
+      "section": 4,
+      "title": "活塞式抽水机",
+      "points": [
+        "压差",
+        "单向阀",
+        "活塞往复",
+        "密封"
+      ],
+      "task": "剖切并单步移动活塞，提交阀门状态图和漏气改进方案",
+      "question": "一个阀门装反会出现什么现象？",
+      "standardIds": [
+        "2.2.8",
+        "5.1.1",
+        "5.2.2"
+      ],
+      "lab": null,
+      "type": "实践",
+      "activities": []
+    },
+    {
+      "id": "P9.5",
+      "book": "八下",
+      "source": "S5",
+      "chapter": 9,
+      "chapterTitle": "压强",
+      "section": 5,
+      "title": "流速与压强",
+      "points": [
+        "一定条件下流速和静压的关系",
+        "升力应用与模型边界"
+      ],
+      "task": "在水平变截面管的稳定流动中读两处流速和压强",
+      "question": "比较两点时为何要控制高度等条件？",
+      "standardIds": [
+        "2.2.8",
+        "5.2.2"
+      ],
+      "lab": null,
+      "type": "剖面",
+      "activities": []
+    },
+    {
+      "id": "P10.1",
+      "book": "八下",
+      "source": "S5",
+      "chapter": 10,
+      "chapterTitle": "浮力",
+      "section": 1,
+      "title": "浮力从哪里来",
+      "points": [
+        "压力差",
+        "竖直向上",
+        "称重法",
+        "排开体积和液体密度"
+      ],
+      "task": "悬挂圆柱缓慢入水，再让完全浸没的圆柱继续下移",
+      "question": "浸没后再深一些，测力计示数会变吗？",
+      "standardIds": [
+        "2.2.9",
+        "4.2.4"
+      ],
+      "lab": "T02",
+      "type": "实验台",
+      "activities": [
+        31,
+        32
+      ]
+    },
+    {
+      "id": "P10.2",
+      "book": "八下",
+      "source": "S5",
+      "chapter": 10,
+      "chapterTitle": "浮力",
+      "section": 2,
+      "title": "阿基米德原理",
+      "points": [
+        "等体积排液",
+        "溢水称量",
+        "F浮=G排=ρ液gV排"
+      ],
+      "task": "加满溢水杯，比较测力计的示数差与排液重",
+      "question": "溢水杯开始没有加满会使哪一项偏小？",
+      "standardIds": [
+        "2.2.9",
+        "4.2.4"
+      ],
+      "lab": "T02",
+      "type": "实验台",
+      "activities": []
+    },
+    {
+      "id": "P10.3",
+      "book": "八下",
+      "source": "S5",
+      "chapter": 10,
+      "chapterTitle": "浮力",
+      "section": 3,
+      "title": "浮沉与应用",
+      "points": [
+        "浮力和重力比较",
+        "漂浮与悬浮",
+        "平均密度",
+        "船舶与潜艇"
+      ],
+      "task": "改变压载舱进水量，在自由释放模式看受力和运动",
+      "question": "同一艘船从河驶入海，排水体积怎么变？",
+      "standardIds": [
+        "2.2.9",
+        "5.2.2"
+      ],
+      "lab": null,
+      "type": "剖面",
+      "activities": []
+    },
+    {
+      "id": "P10.4",
+      "book": "八下",
+      "source": "S5",
+      "chapter": 10,
+      "chapterTitle": "浮力",
+      "section": 4,
+      "title": "微型密度计",
+      "points": [
+        "漂浮平衡",
+        "浸入深度与密度",
+        "标定和量程"
+      ],
+      "task": "调配重，以已知液体标定，再提交未知液体估值",
+      "question": "为什么密度越大，浸入的部分越短？",
+      "standardIds": [
+        "2.2.9",
+        "1.2.3",
+        "5.2.2"
+      ],
+      "lab": null,
+      "type": "实践",
+      "activities": []
+    },
+    {
+      "id": "P11.1",
+      "book": "八下",
+      "source": "S5",
+      "chapter": 11,
+      "chapterTitle": "功和机械能",
+      "section": 1,
+      "title": "做功的条件",
+      "points": [
+        "力",
+        "沿力方向的距离",
+        "同向恒力 W=Fs",
+        "能量转移"
+      ],
+      "task": "拉箱、举箱、水平匀速提箱，逐个指定所研究的力",
+      "question": "水平搬运时向上的提力做功吗？",
+      "standardIds": [
+        "3.1.3",
+        "3.2.2"
+      ],
+      "lab": null,
+      "type": "情境",
+      "activities": []
+    },
+    {
+      "id": "P11.2",
+      "book": "八下",
+      "source": "S5",
+      "chapter": 11,
+      "chapterTitle": "功和机械能",
+      "section": 2,
+      "title": "功率",
+      "points": [
+        "做功快慢",
+        "P=W/t",
+        "瓦与千瓦",
+        "同向时 P=Fv"
+      ],
+      "task": "比较两台升降机，分别固定高度、载重或时间",
+      "question": "做功多的机器功率一定大吗？",
+      "standardIds": [
+        "3.2.2",
+        "3.1.3"
+      ],
+      "lab": null,
+      "type": "图表",
+      "activities": []
+    },
+    {
+      "id": "P11.3",
+      "book": "八下",
+      "source": "S5",
+      "chapter": 11,
+      "chapterTitle": "功和机械能",
+      "section": 3,
+      "title": "动能与势能",
+      "points": [
+        "质量和速度",
+        "高度与参考面",
+        "弹性形变",
+        "转换法"
+      ],
+      "task": "改小球速度或质量，以推动同一木块的距离作比较",
+      "question": "用推动距离比较动能要保持什么相同？",
+      "standardIds": [
+        "3.1.1",
+        "3.2.1"
+      ],
+      "lab": null,
+      "type": "三维",
+      "activities": []
+    },
+    {
+      "id": "P11.4",
+      "book": "八下",
+      "source": "S5",
+      "chapter": 11,
+      "chapterTitle": "功和机械能",
+      "section": 4,
+      "title": "机械能的转化",
+      "points": [
+        "动能",
+        "重力势能",
+        "弹性势能",
+        "机械能与内能"
+      ],
+      "task": "让滚道小球往返，开关摩擦，对照高度和能量条",
+      "question": "有摩擦时，减少的机械能去了哪里？",
+      "standardIds": [
+        "3.1.2",
+        "3.2.1",
+        "3.5.1"
+      ],
+      "lab": null,
+      "type": "三维",
+      "activities": [
+        56
+      ]
+    },
+    {
+      "id": "P12.1",
+      "book": "八下",
+      "source": "S5",
+      "chapter": 12,
+      "chapterTitle": "简单机械",
+      "section": 1,
+      "title": "杠杆平衡",
+      "points": [
+        "支点",
+        "动力和阻力",
+        "到作用线的垂距",
+        "F₁l₁=F₂l₂"
+      ],
+      "task": "移动砝码和支点，再把拉力改成斜向，画力臂",
+      "question": "支点到施力点的距离一定是力臂吗？",
+      "standardIds": [
+        "2.2.6",
+        "4.2.5"
+      ],
+      "lab": "T10",
+      "type": "实验台",
+      "activities": [
+        26
+      ]
+    },
+    {
+      "id": "P12.2",
+      "book": "八下",
+      "source": "S5",
+      "chapter": 12,
+      "chapterTitle": "简单机械",
+      "section": 2,
+      "title": "自制杆秤",
+      "points": [
+        "杠杆标定",
+        "零点",
+        "分度",
+        "秤砣与量程",
+        "传统衡器"
+      ],
+      "task": "选择提钮与秤砣，标出刻度，提交盲测偏差表",
+      "question": "换提钮后为何要换刻度？",
+      "standardIds": [
+        "2.2.6",
+        "3.2.4",
+        "5.2.1"
+      ],
+      "lab": null,
+      "type": "实践",
+      "activities": []
+    },
+    {
+      "id": "P12.3",
+      "book": "八下",
+      "source": "S5",
+      "chapter": 12,
+      "chapterTitle": "简单机械",
+      "section": 3,
+      "title": "定滑轮和动滑轮",
+      "points": [
+        "改方向",
+        "省力",
+        "承重绳段",
+        "力与距离的交换"
+      ],
+      "task": "重绕绳路，追踪提升高度与绳端路程，比较古代起重装置",
+      "question": "哪几段绳子实际托着动滑轮？",
+      "standardIds": [
+        "2.2.6",
+        "3.2.4",
+        "5.2.1"
+      ],
+      "lab": null,
+      "type": "三维",
+      "activities": []
+    },
+    {
+      "id": "P12.4",
+      "book": "八下",
+      "source": "S5",
+      "chapter": 12,
+      "chapterTitle": "简单机械",
+      "section": 4,
+      "title": "机械效率",
+      "points": [
+        "有用功",
+        "额外功",
+        "总功",
+        "η=W有用/W总",
+        "效率改进"
+      ],
+      "task": "匀速提升同一重物，换动滑轮，比较测得的力和距离",
+      "question": "省力更多是否一定效率更高？",
+      "standardIds": [
+        "3.2.3",
+        "3.5.2"
+      ],
+      "lab": null,
+      "type": "图表",
+      "activities": [
+        57
+      ]
+    },
+    {
+      "id": "P13.1",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 13,
+      "chapterTitle": "内能",
+      "section": 1,
+      "title": "热量和比热容",
+      "points": [
+        "热传递",
+        "质量",
+        "温度变化",
+        "比热容",
+        "无相变时吸热量 Q=cmΔt"
+      ],
+      "task": "在相同加热条件下比较水和油，匹配相同质量或温升",
+      "question": "升温较慢就表示吸热较少吗？",
+      "standardIds": [
+        "3.3.1",
+        "3.3.2",
+        "1.2.1"
+      ],
+      "lab": null,
+      "type": "图表",
+      "activities": [
+        9,
+        58
+      ]
+    },
+    {
+      "id": "P13.2",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 13,
+      "chapterTitle": "内能",
+      "section": 2,
+      "title": "分子动理论",
+      "points": [
+        "分子与原子",
+        "间隙",
+        "扩散",
+        "无规则运动",
+        "分子间引力与斥力",
+        "微观尺度"
+      ],
+      "task": "切换宏观与粒子示意，改温度，比较扩散快慢和压缩程度",
+      "question": "扩散到均匀以后分子还动吗？",
+      "standardIds": [
+        "1.3.1",
+        "1.3.4",
+        "2.1.2",
+        "2.1.3"
+      ],
+      "lab": null,
+      "type": "微观",
+      "activities": [
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "P13.3",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 13,
+      "chapterTitle": "内能",
+      "section": 3,
+      "title": "内能及其改变",
+      "points": [
+        "分子动能和势能",
+        "做功",
+        "热传递",
+        "内能与温度的区别"
+      ],
+      "task": "对照压缩气体和加热气体两条路径，比较内能变化",
+      "question": "两杯水温度相同，内能一定相同吗？",
+      "standardIds": [
+        "2.1.2",
+        "3.3.1",
+        "3.1.2"
+      ],
+      "lab": null,
+      "type": "剖面",
+      "activities": [
+        53
+      ]
+    },
+    {
+      "id": "P14.1",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 14,
+      "chapterTitle": "内能的利用",
+      "section": 1,
+      "title": "能量转化与守恒",
+      "points": [
+        "能量形式",
+        "转移与转化",
+        "总量守恒",
+        "方向性"
+      ],
+      "task": "追踪刹车前后机械能、内能与环境交换，补齐能量账",
+      "question": "能量守恒，为什么还要节能？",
+      "standardIds": [
+        "3.1.1",
+        "3.1.2",
+        "3.5.1",
+        "3.5.3"
+      ],
+      "lab": null,
+      "type": "图解",
+      "activities": []
+    },
+    {
+      "id": "P14.2",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 14,
+      "chapterTitle": "内能的利用",
+      "section": 2,
+      "title": "热机的循环",
+      "points": [
+        "内能转化为机械能",
+        "四冲程",
+        "气门",
+        "活塞和曲轴"
+      ],
+      "task": "逐步转曲轴观察各冲程，标出对外做功的阶段",
+      "question": "四个冲程都由燃气对活塞做正功吗？",
+      "standardIds": [
+        "3.3.3",
+        "3.2.4",
+        "5.2.2"
+      ],
+      "lab": null,
+      "type": "剖面",
+      "activities": [
+        52,
+        59
+      ]
+    },
+    {
+      "id": "P14.3",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 14,
+      "chapterTitle": "内能的利用",
+      "section": 3,
+      "title": "燃料与热机效率",
+      "points": [
+        "燃料热值",
+        "完全燃烧 Q放=mq",
+        "有用功与热损失"
+      ],
+      "task": "调整给定损失比例，比较同样燃料产生的有用功",
+      "question": "热值高就说明发动机效率高吗？",
+      "standardIds": [
+        "3.3.1",
+        "3.5.2",
+        "3.5.3"
+      ],
+      "lab": null,
+      "type": "图表",
+      "activities": []
+    },
+    {
+      "id": "P14.4",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 14,
+      "chapterTitle": "内能的利用",
+      "section": 4,
+      "title": "热机模型",
+      "points": [
+        "能量转化",
+        "结构与功能",
+        "原型迭代"
+      ],
+      "task": "用虚拟部件搭建热机示意，提交循环图和失效分析",
+      "question": "哪个部分把往复运动变成转动？",
+      "standardIds": [
+        "3.3.3",
+        "5.2.2"
+      ],
+      "lab": null,
+      "type": "实践",
+      "activities": []
+    },
+    {
+      "id": "P15.1",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 15,
+      "chapterTitle": "电流和电路",
+      "section": 1,
+      "title": "电荷与起电",
+      "points": [
+        "两种电荷",
+        "相互作用",
+        "电子转移",
+        "验电器",
+        "核式结构",
+        "导体与绝缘体"
+      ],
+      "task": "摩擦分离两物体并核对电子数，比较原子模型，解释静电防护",
+      "question": "两个物体互相吸引就一定带异种电荷吗？",
+      "standardIds": [
+        "2.4.1",
+        "1.3.2",
+        "1.2.1"
+      ],
+      "lab": null,
+      "type": "微观",
+      "activities": [
+        44
+      ]
+    },
+    {
+      "id": "P15.2",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 15,
+      "chapterTitle": "电流和电路",
+      "section": 2,
+      "title": "电流和电路",
+      "points": [
+        "电源",
+        "用电器",
+        "开关",
+        "导线",
+        "约定电流方向",
+        "通路与故障",
+        "电路图"
+      ],
+      "task": "在低压虚拟电路中接通或断开，切换电荷与电流箭头",
+      "question": "金属中电子的定向移动和电流方向相同吗？",
+      "standardIds": [
+        "3.4.1",
+        "3.4.4"
+      ],
+      "lab": null,
+      "type": "电路",
+      "activities": []
+    },
+    {
+      "id": "P15.3",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 15,
+      "chapterTitle": "电流和电路",
+      "section": 3,
+      "title": "串联和并联",
+      "points": [
+        "节点",
+        "支路",
+        "干路",
+        "开关控制",
+        "实物图与电路图"
+      ],
+      "task": "连接两灯，移动开关和断开一条支路，比较另一灯状态",
+      "question": "仅凭两个灯都亮能判定连接方式吗？",
+      "standardIds": [
+        "3.4.4"
+      ],
+      "lab": null,
+      "type": "电路",
+      "activities": [
+        63
+      ]
+    },
+    {
+      "id": "P15.4",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 15,
+      "chapterTitle": "电流和电路",
+      "section": 4,
+      "title": "测量电流",
+      "points": [
+        "安培与毫安",
+        "电流表串联",
+        "极性",
+        "量程与读数"
+      ],
+      "task": "选择量程，把电流表插入已有回路的断口",
+      "question": "同一偏转对应两个量程时怎样读数？",
+      "standardIds": [
+        "3.4.2",
+        "3.4.3",
+        "4.1.7"
+      ],
+      "lab": "T03",
+      "type": "实验台",
+      "activities": [
+        61
+      ]
+    },
+    {
+      "id": "P15.5",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 15,
+      "chapterTitle": "电流和电路",
+      "section": 5,
+      "title": "串并联的电流",
+      "points": [
+        "串联电流处处相等",
+        "并联干路电流为各支路电流之和"
+      ],
+      "task": "改两支路的电阻，在三个位置依次测量电流",
+      "question": "两条并联支路中的电流一定相等吗？",
+      "standardIds": [
+        "3.4.4",
+        "4.2.11"
+      ],
+      "lab": "T03",
+      "type": "实验台",
+      "activities": [
+        65
+      ]
+    },
+    {
+      "id": "P16.1",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 16,
+      "chapterTitle": "电压与电阻",
+      "section": 1,
+      "title": "电压和电压表",
+      "points": [
+        "电源",
+        "电压单位",
+        "电压表并联",
+        "量程",
+        "极性",
+        "读数"
+      ],
+      "task": "高亮被测两点，选择电压表量程并读数",
+      "question": "说电压时为什么要指明哪两点？",
+      "standardIds": [
+        "3.4.2",
+        "3.4.3",
+        "4.1.8"
+      ],
+      "lab": "T03",
+      "type": "实验台",
+      "activities": [
+        62
+      ]
+    },
+    {
+      "id": "P16.2",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 16,
+      "chapterTitle": "电压与电阻",
+      "section": 2,
+      "title": "串并联的电压",
+      "points": [
+        "串联分压",
+        "并联各支路两端电压相等"
+      ],
+      "task": "测量不同电阻两端与电源两端电压，对照节点",
+      "question": "串联的两个电阻一定平分电源电压吗？",
+      "standardIds": [
+        "3.4.4",
+        "4.2.11"
+      ],
+      "lab": "T03",
+      "type": "实验台",
+      "activities": [
+        65
+      ]
+    },
+    {
+      "id": "P16.3",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 16,
+      "chapterTitle": "电压与电阻",
+      "section": 3,
+      "title": "影响电阻的因素",
+      "points": [
+        "电阻与材料",
+        "长度",
+        "横截面积",
+        "温度",
+        "导电性和新材料"
+      ],
+      "task": "只改一项导线条件，比较电阻，讨论半导体器件用途",
+      "question": "断开电源后这根导线的电阻消失了吗？",
+      "standardIds": [
+        "1.2.1",
+        "1.2.4",
+        "3.4.2",
+        "5.3.2"
+      ],
+      "lab": null,
+      "type": "图表",
+      "activities": [
+        8
+      ]
+    },
+    {
+      "id": "P16.4",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 16,
+      "chapterTitle": "电压与电阻",
+      "section": 4,
+      "title": "滑动变阻器",
+      "points": [
+        "有效电阻丝",
+        "接线柱选择",
+        "限流",
+        "调节与保护"
+      ],
+      "task": "高亮接入的电阻丝，交换端子后再移动滑片",
+      "question": "向右推一定让电阻变大吗？",
+      "standardIds": [
+        "3.4.2",
+        "3.4.4"
+      ],
+      "lab": null,
+      "type": "电路",
+      "activities": []
+    },
+    {
+      "id": "P16.5",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 16,
+      "chapterTitle": "电压与电阻",
+      "section": 5,
+      "title": "可调光台灯",
+      "points": [
+        "调节电流",
+        "元件选型",
+        "额定值",
+        "调光范围"
+      ],
+      "task": "设计低压调光模型，提交接线图和亮度变化记录",
+      "question": "滑片在哪一端时电流最小？",
+      "standardIds": [
+        "3.4.4",
+        "3.4.5",
+        "5.1.1",
+        "5.2.2"
+      ],
+      "lab": null,
+      "type": "实践",
+      "activities": []
+    },
+    {
+      "id": "P17.1",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 17,
+      "chapterTitle": "欧姆定律",
+      "section": 1,
+      "title": "电流和电压、电阻的关系",
+      "points": [
+        "控制变量",
+        "定阻测 I–U",
+        "定压测 I–R",
+        "反比图像"
+      ],
+      "task": "调滑片取三组值，换电阻后调回目标电压，比较两图",
+      "question": "换了电阻为何还要重新调滑片？",
+      "standardIds": [
+        "3.4.2",
+        "4.2.12"
+      ],
+      "lab": "T03",
+      "type": "实验台",
+      "activities": [
+        60
+      ]
+    },
+    {
+      "id": "P17.2",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 17,
+      "chapterTitle": "欧姆定律",
+      "section": 2,
+      "title": "欧姆定律",
+      "points": [
+        "同一段导体",
+        "同一状态",
+        "I=U/R",
+        "单位和适用条件"
+      ],
+      "task": "给定两个量预测第三个，比较恒温定值电阻与灯丝曲线",
+      "question": "由 R=U/I 能推出电阻随电压增大吗？",
+      "standardIds": [
+        "3.4.2"
+      ],
+      "lab": null,
+      "type": "图表",
+      "activities": []
+    },
+    {
+      "id": "P17.3",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 17,
+      "chapterTitle": "欧姆定律",
+      "section": 3,
+      "title": "伏安法测电阻",
+      "points": [
+        "电表接法",
+        "调节",
+        "R=U/I",
+        "定值电阻与灯丝的区别"
+      ],
+      "task": "替换未知元件，分别记录多次结果，比较平均值是否有意义",
+      "question": "灯丝在不同亮度下的电阻能直接平均吗？",
+      "standardIds": [
+        "3.4.2",
+        "3.4.3",
+        "4.1.9"
+      ],
+      "lab": "T03",
+      "type": "实验台",
+      "activities": [
+        64
+      ]
+    },
+    {
+      "id": "P17.4",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 17,
+      "chapterTitle": "欧姆定律",
+      "section": 4,
+      "title": "串并联中的欧姆定律",
+      "points": [
+        "等效电阻",
+        "串联分压",
+        "并联分流",
+        "简单电路计算"
+      ],
+      "task": "把两个电阻替换为等效元件，对照干路电流",
+      "question": "并联增加一路，等效电阻如何变？",
+      "standardIds": [
+        "3.4.2",
+        "3.4.4"
+      ],
+      "lab": null,
+      "type": "电路",
+      "activities": []
+    },
+    {
+      "id": "P18.1",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 18,
+      "chapterTitle": "电功率",
+      "section": 1,
+      "title": "电能和电功",
+      "points": [
+        "电能表",
+        "千瓦时与焦耳",
+        "W=UIt",
+        "能量转化"
+      ],
+      "task": "读两次电能表示数，比较相同功率运行不同时长的耗电量",
+      "question": "一度电是功率还是能量？",
+      "standardIds": [
+        "3.4.1",
+        "3.4.5"
+      ],
+      "lab": null,
+      "type": "图表",
+      "activities": []
+    },
+    {
+      "id": "P18.2",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 18,
+      "chapterTitle": "电功率",
+      "section": 2,
+      "title": "额定功率和实际功率",
+      "points": [
+        "P=W/t=UI",
+        "额定状态",
+        "测灯泡功率",
+        "实际亮度"
+      ],
+      "task": "调至不同电压，记录 U、I 和亮度，比较实际功率",
+      "question": "灯泡标注的瓦数在任何电压下都成立吗？",
+      "standardIds": [
+        "3.4.3",
+        "3.4.5"
+      ],
+      "lab": null,
+      "type": "电路",
+      "activities": []
+    },
+    {
+      "id": "P18.3",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 18,
+      "chapterTitle": "电功率",
+      "section": 3,
+      "title": "家庭节电建议",
+      "points": [
+        "功率",
+        "时长",
+        "待机能耗",
+        "节电量估算"
+      ],
+      "task": "对虚拟家庭按日列用电清单，提交有计算依据的改进建议",
+      "question": "节电优先级能只看铭牌功率吗？",
+      "standardIds": [
+        "3.4.5",
+        "3.4.7",
+        "5.1.3"
+      ],
+      "lab": null,
+      "type": "实践",
+      "activities": []
+    },
+    {
+      "id": "P18.4",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 18,
+      "chapterTitle": "电功率",
+      "section": 4,
+      "title": "电流的热效应",
+      "points": [
+        "焦耳定律 Q=I²Rt",
+        "控制变量",
+        "纯电阻电路",
+        "散热"
+      ],
+      "task": "在相同条件下改变电流、电阻或时间，比较温升",
+      "question": "比较不同电阻发热时，保持电流还是电压相同？",
+      "standardIds": [
+        "3.4.6",
+        "3.1.2"
+      ],
+      "lab": null,
+      "type": "剖面",
+      "activities": [
+        55,
+        66
+      ]
+    },
+    {
+      "id": "P19.1",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 19,
+      "chapterTitle": "生活用电",
+      "section": 1,
+      "title": "用电风险识别",
+      "points": [
+        "绝缘",
+        "保护接地",
+        "触电风险",
+        "过载与短路",
+        "防护意识"
+      ],
+      "task": "只在安全情境图中辨认隐患并说明原因",
+      "question": "为什么电器外壳和工作回路要分开表示？",
+      "standardIds": [
+        "3.4.7",
+        "5.1.2"
+      ],
+      "lab": null,
+      "type": "情境",
+      "activities": []
+    },
+    {
+      "id": "P19.2",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 19,
+      "chapterTitle": "生活用电",
+      "section": 2,
+      "title": "家庭供电的组成",
+      "points": [
+        "火线",
+        "零线",
+        "保护地线",
+        "电能表",
+        "保护装置",
+        "支路并联"
+      ],
+      "task": "在低压等效图上观察不同故障对应的状态，不展示市电实操",
+      "question": "一个支路断开，其他支路一定断电吗？",
+      "standardIds": [
+        "3.4.7",
+        "3.4.4",
+        "5.1.2"
+      ],
+      "lab": null,
+      "type": "图解",
+      "activities": [
+        67
+      ]
+    },
+    {
+      "id": "P19.3",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 19,
+      "chapterTitle": "生活用电",
+      "section": 3,
+      "title": "住宅用电设计",
+      "points": [
+        "需求清单",
+        "负荷估算",
+        "控制关系和安全检查"
+      ],
+      "task": "给虚拟户型标用电区，提交用电需求与风险清单",
+      "question": "哪些设备同时工作会增加总负荷？",
+      "standardIds": [
+        "3.4.7",
+        "5.1.2",
+        "5.2.2"
+      ],
+      "lab": null,
+      "type": "实践",
+      "activities": []
+    },
+    {
+      "id": "P20.1",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 20,
+      "chapterTitle": "电与磁",
+      "section": 1,
+      "title": "磁现象和磁场",
+      "points": [
+        "磁极",
+        "磁化",
+        "磁场方向",
+        "磁感线",
+        "地磁场"
+      ],
+      "task": "在条形磁铁周围移动小磁针，再比较铁屑分布和指南针",
+      "question": "仅看铁屑能确定磁场的方向吗？",
+      "standardIds": [
+        "1.2.1",
+        "2.4.2",
+        "5.2.1"
+      ],
+      "lab": null,
+      "type": "三维",
+      "activities": [
+        7,
+        45
+      ]
+    },
+    {
+      "id": "P20.2",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 20,
+      "chapterTitle": "电与磁",
+      "section": 2,
+      "title": "电流的磁效应",
+      "points": [
+        "通电导线",
+        "螺线管",
+        "绕向",
+        "电流方向",
+        "安培定则"
+      ],
+      "task": "反接模拟电源或换绕法，逐点记录小磁针 N 极朝向",
+      "question": "同时反转绕向和电流，磁极怎么变？",
+      "standardIds": [
+        "2.4.3",
+        "4.2.9"
+      ],
+      "lab": "T11",
+      "type": "实验台",
+      "activities": [
+        46,
+        47
+      ]
+    },
+    {
+      "id": "P20.3",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 20,
+      "chapterTitle": "电与磁",
+      "section": 3,
+      "title": "电磁铁和继电器",
+      "points": [
+        "匝数",
+        "电流",
+        "铁芯",
+        "控制电路",
+        "被控电路"
+      ],
+      "task": "同电流下换匝数，观察衔铁与触点动作",
+      "question": "增加匝数后为何还要检查电流？",
+      "standardIds": [
+        "2.4.3",
+        "5.2.2"
+      ],
+      "lab": null,
+      "type": "剖面",
+      "activities": []
+    },
+    {
+      "id": "P20.4",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 20,
+      "chapterTitle": "电与磁",
+      "section": 4,
+      "title": "通电导体受力与电动机",
+      "points": [
+        "电流与磁场方向",
+        "线圈转动",
+        "换向器",
+        "电能转化"
+      ],
+      "task": "分别反转电流或磁场，暂停在换向前后看受力",
+      "question": "为什么线圈过了平衡位置要换向？",
+      "standardIds": [
+        "2.4.4",
+        "3.4.1"
+      ],
+      "lab": null,
+      "type": "剖面",
+      "activities": [
+        48,
+        54
+      ]
+    },
+    {
+      "id": "P20.5",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 20,
+      "chapterTitle": "电与磁",
+      "section": 5,
+      "title": "简易直流电动机",
+      "points": [
+        "线圈",
+        "支架",
+        "电接触",
+        "换向或间歇供电",
+        "调试"
+      ],
+      "task": "虚拟装配后排查线圈不转的原因，提交结构图和改进记录",
+      "question": "接触不良和起始位置不当怎样区分？",
+      "standardIds": [
+        "2.4.4",
+        "5.2.2"
+      ],
+      "lab": null,
+      "type": "实践",
+      "activities": [
+        49
+      ]
+    },
+    {
+      "id": "P20.6",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 20,
+      "chapterTitle": "电与磁",
+      "section": 6,
+      "title": "电磁感应与发电机",
+      "points": [
+        "闭合回路",
+        "切割磁感线",
+        "运动方向",
+        "感应电流",
+        "机械能转化"
+      ],
+      "task": "改变开关、磁场和运动方向，比较电流计指针偏向",
+      "question": "导体只要在磁场中运动就有感应电流吗？",
+      "standardIds": [
+        "2.4.5",
+        "3.1.2",
+        "4.2.10"
+      ],
+      "lab": "T12",
+      "type": "实验台",
+      "activities": [
+        50,
+        51
+      ]
+    },
+    {
+      "id": "P21.1",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 21,
+      "chapterTitle": "电磁波及其应用",
+      "section": 1,
+      "title": "电磁波的传播",
+      "points": [
+        "真空传播",
+        "波速",
+        "波长",
+        "频率",
+        "c=λf",
+        "频谱"
+      ],
+      "task": "锁定真空波速，调整频率，在时间和空间两个坐标系读图",
+      "question": "提高频率后，真空中的波速变吗？",
+      "standardIds": [
+        "2.4.6"
+      ],
+      "lab": null,
+      "type": "图表",
+      "activities": []
+    },
+    {
+      "id": "P21.2",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 21,
+      "chapterTitle": "电磁波及其应用",
+      "section": 2,
+      "title": "广播、电视和移动通信",
+      "points": [
+        "信息编码",
+        "发射",
+        "接收",
+        "信号还原",
+        "基站"
+      ],
+      "task": "按信号流向拼出通信链，移动终端看覆盖变化",
+      "question": "接收机把哪一段信号还原成声音？",
+      "standardIds": [
+        "2.4.6",
+        "5.2.3"
+      ],
+      "lab": null,
+      "type": "图解",
+      "activities": []
+    },
+    {
+      "id": "P21.3",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 21,
+      "chapterTitle": "电磁波及其应用",
+      "section": 3,
+      "title": "卫星与光纤通信",
+      "points": [
+        "中继",
+        "传播距离与时延",
+        "光纤导光",
+        "航天与信息技术"
+      ],
+      "task": "比较两种传输路径，画光纤剖面，区分导航和通信",
+      "question": "为什么远距离卫星通话可能有延迟？",
+      "standardIds": [
+        "2.4.6",
+        "2.3.3",
+        "5.2.3",
+        "5.3.3"
+      ],
+      "lab": null,
+      "type": "剖面",
+      "activities": []
+    },
+    {
+      "id": "P22.1",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 22,
+      "chapterTitle": "能源与可持续发展",
+      "section": 1,
+      "title": "能源利用与挑战",
+      "points": [
+        "一次与二次能源",
+        "可再生性",
+        "供需",
+        "环境代价"
+      ],
+      "task": "给能源分类，比较不同情境的供能和环境影响",
+      "question": "电能本身能直接归为可再生能源吗？",
+      "standardIds": [
+        "3.6.1",
+        "3.6.3",
+        "5.3.1"
+      ],
+      "lab": null,
+      "type": "情境",
+      "activities": []
+    },
+    {
+      "id": "P22.2",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 22,
+      "chapterTitle": "能源与可持续发展",
+      "section": 2,
+      "title": "新能源技术",
+      "points": [
+        "太阳能",
+        "风能",
+        "核能特点与问题",
+        "能量转换",
+        "储能与材料"
+      ],
+      "task": "比较不同光照和风况下的供电曲线，评议核能利弊与储能材料",
+      "question": "低碳和可再生能直接画等号吗？",
+      "standardIds": [
+        "3.6.1",
+        "3.6.2",
+        "3.6.3",
+        "5.3.2",
+        "5.3.3"
+      ],
+      "lab": null,
+      "type": "图表",
+      "activities": [
+        68
+      ]
+    },
+    {
+      "id": "P22.3",
+      "book": "九全",
+      "source": "S6",
+      "chapter": 22,
+      "chapterTitle": "能源与可持续发展",
+      "section": 3,
+      "title": "校园节能方案",
+      "points": [
+        "基线",
+        "转换效率",
+        "节能估算",
+        "可持续性与权衡"
+      ],
+      "task": "模拟校园供需，提交节能方案、测量计划与复核办法",
+      "question": "怎样判断节电来自设备改造还是使用时长变短？",
+      "standardIds": [
+        "3.5.2",
+        "3.5.3",
+        "3.6.3",
+        "5.1.3",
+        "5.3.1"
+      ],
+      "lab": null,
+      "type": "实践",
+      "activities": []
+    }
+  ],
+  "standards": [
+    {
+      "id": "1.1.1",
+      "theme": "物质",
+      "topic": "物质的形态和变化",
+      "goal": "三态的特征与应用",
+      "lessons": [
+        "P3.1"
+      ]
+    },
+    {
+      "id": "1.1.2",
+      "theme": "物质",
+      "topic": "物质的形态和变化",
+      "goal": "温度计原理、测温和环境温度议题",
+      "lessons": [
+        "P3.1"
+      ]
+    },
+    {
+      "id": "1.1.3",
+      "theme": "物质",
+      "topic": "物质的形态和变化",
+      "goal": "相变条件、特征温度、吸热与放热",
+      "lessons": [
+        "P3.2",
+        "P3.3",
+        "P3.4",
+        "P3.5",
+        "P9.3"
+      ]
+    },
+    {
+      "id": "1.1.4",
+      "theme": "物质",
+      "topic": "物质的形态和变化",
+      "goal": "水循环、水资源状况与保护",
+      "lessons": [
+        "P3.4",
+        "P3.5"
+      ]
+    },
+    {
+      "id": "1.2.1",
+      "theme": "物质",
+      "topic": "物质的属性",
+      "goal": "比较弹性、磁性、导电和导热等性质",
+      "lessons": [
+        "P6.4",
+        "P7.2",
+        "P13.1",
+        "P15.1",
+        "P16.3",
+        "P20.1"
+      ]
+    },
+    {
+      "id": "1.2.2",
+      "theme": "物质",
+      "topic": "物质的属性",
+      "goal": "理解质量并称量固体与液体",
+      "lessons": [
+        "P6.1",
+        "P6.3"
+      ]
+    },
+    {
+      "id": "1.2.3",
+      "theme": "物质",
+      "topic": "物质的属性",
+      "goal": "建立密度概念，测量并解释实际现象",
+      "lessons": [
+        "P6.2",
+        "P6.3",
+        "P6.4",
+        "P10.4"
+      ]
+    },
+    {
+      "id": "1.2.4",
+      "theme": "物质",
+      "topic": "物质的属性",
+      "goal": "用材料性质解释技术选择与进步",
+      "lessons": [
+        "P6.4",
+        "P16.3"
+      ]
+    },
+    {
+      "id": "1.3.1",
+      "theme": "物质",
+      "topic": "物质的结构和物质世界的尺度",
+      "goal": "用分子、原子描述常见物质的构成",
+      "lessons": [
+        "P13.2"
+      ]
+    },
+    {
+      "id": "1.3.2",
+      "theme": "物质",
+      "topic": "物质的结构和物质世界的尺度",
+      "goal": "核式结构及探索微观世界的历程",
+      "lessons": [
+        "P15.1"
+      ]
+    },
+    {
+      "id": "1.3.3",
+      "theme": "物质",
+      "topic": "物质的结构和物质世界的尺度",
+      "goal": "太阳系和宇宙的探索历程与进展",
+      "lessons": [
+        "P5.5"
+      ]
+    },
+    {
+      "id": "1.3.4",
+      "theme": "物质",
+      "topic": "物质的结构和物质世界的尺度",
+      "goal": "比较微观到天体的数量级",
+      "lessons": [
+        "P5.5",
+        "P13.2"
+      ]
+    },
+    {
+      "id": "2.1.1",
+      "theme": "运动和相互作用",
+      "topic": "多种多样的运动形式",
+      "goal": "用参照物描述机械运动的相对性",
+      "lessons": [
+        "P1.2"
+      ]
+    },
+    {
+      "id": "2.1.2",
+      "theme": "运动和相互作用",
+      "topic": "多种多样的运动形式",
+      "goal": "热现象、分子热运动与分子动理论",
+      "lessons": [
+        "P13.2",
+        "P13.3"
+      ]
+    },
+    {
+      "id": "2.1.3",
+      "theme": "运动和相互作用",
+      "topic": "多种多样的运动形式",
+      "goal": "从多种运动形式理解物质不断运动",
+      "lessons": [
+        "P0.0",
+        "P1.2",
+        "P13.2"
+      ]
+    },
+    {
+      "id": "2.2.1",
+      "theme": "运动和相互作用",
+      "topic": "机械运动和力",
+      "goal": "估测、选择工具并测量长度和时间",
+      "lessons": [
+        "P0.0",
+        "P1.1"
+      ]
+    },
+    {
+      "id": "2.2.2",
+      "theme": "运动和相互作用",
+      "topic": "机械运动和力",
+      "goal": "用速度描述、测量和计算运动快慢",
+      "lessons": [
+        "P1.3",
+        "P1.4"
+      ]
+    },
+    {
+      "id": "2.2.3",
+      "theme": "运动和相互作用",
+      "topic": "机械运动和力",
+      "goal": "力的效果、重力、弹力及滑动摩擦的影响因素",
+      "lessons": [
+        "P7.1",
+        "P7.2",
+        "P7.3",
+        "P8.3"
+      ]
+    },
+    {
+      "id": "2.2.4",
+      "theme": "运动和相互作用",
+      "topic": "机械运动和力",
+      "goal": "力的测绘、同线合力与二力平衡",
+      "lessons": [
+        "P7.1",
+        "P7.2",
+        "P7.3",
+        "P8.2",
+        "P8.3",
+        "P8.4"
+      ]
+    },
+    {
+      "id": "2.2.5",
+      "theme": "运动和相互作用",
+      "topic": "机械运动和力",
+      "goal": "由实验推理牛顿第一定律，用惯性解释现象",
+      "lessons": [
+        "P8.1",
+        "P8.4"
+      ]
+    },
+    {
+      "id": "2.2.6",
+      "theme": "运动和相互作用",
+      "topic": "机械运动和力",
+      "goal": "简单机械和杠杆平衡",
+      "lessons": [
+        "P12.1",
+        "P12.2",
+        "P12.3"
+      ]
+    },
+    {
+      "id": "2.2.7",
+      "theme": "运动和相互作用",
+      "topic": "机械运动和力",
+      "goal": "从压力效果理解压强与调节方法",
+      "lessons": [
+        "P9.1"
+      ]
+    },
+    {
+      "id": "2.2.8",
+      "theme": "运动和相互作用",
+      "topic": "机械运动和力",
+      "goal": "液体压强的因素、大气压与流速效应",
+      "lessons": [
+        "P9.2",
+        "P9.3",
+        "P9.4",
+        "P9.5"
+      ]
+    },
+    {
+      "id": "2.2.9",
+      "theme": "运动和相互作用",
+      "topic": "机械运动和力",
+      "goal": "浮力的因素、阿基米德原理和浮沉应用",
+      "lessons": [
+        "P10.1",
+        "P10.2",
+        "P10.3",
+        "P10.4"
+      ]
+    },
+    {
+      "id": "2.3.1",
+      "theme": "运动和相互作用",
+      "topic": "声和光",
+      "goal": "验证振动发声及传声条件",
+      "lessons": [
+        "P2.1"
+      ]
+    },
+    {
+      "id": "2.3.2",
+      "theme": "运动和相互作用",
+      "topic": "声和光",
+      "goal": "分辨声音特性、应用及噪声防控",
+      "lessons": [
+        "P2.2",
+        "P2.3",
+        "P2.4",
+        "P2.5"
+      ]
+    },
+    {
+      "id": "2.3.3",
+      "theme": "运动和相互作用",
+      "topic": "声和光",
+      "goal": "探究反射规律和观察折射",
+      "lessons": [
+        "P4.1",
+        "P4.2",
+        "P4.4",
+        "P21.3"
+      ]
+    },
+    {
+      "id": "2.3.4",
+      "theme": "运动和相互作用",
+      "topic": "声和光",
+      "goal": "验证平面镜的物像关系与用途",
+      "lessons": [
+        "P4.3"
+      ]
+    },
+    {
+      "id": "2.3.5",
+      "theme": "运动和相互作用",
+      "topic": "声和光",
+      "goal": "透镜作用、凸透镜成像与仪器应用",
+      "lessons": [
+        "P5.1",
+        "P5.2",
+        "P5.3",
+        "P5.4",
+        "P5.5"
+      ]
+    },
+    {
+      "id": "2.3.6",
+      "theme": "运动和相互作用",
+      "topic": "声和光",
+      "goal": "白光分解与色光叠加",
+      "lessons": [
+        "P4.5"
+      ]
+    },
+    {
+      "id": "2.4.1",
+      "theme": "运动和相互作用",
+      "topic": "电和磁",
+      "goal": "摩擦起电、静电的防范与应用",
+      "lessons": [
+        "P15.1"
+      ]
+    },
+    {
+      "id": "2.4.2",
+      "theme": "运动和相互作用",
+      "topic": "电和磁",
+      "goal": "从实验认识磁场与地磁",
+      "lessons": [
+        "P20.1"
+      ]
+    },
+    {
+      "id": "2.4.3",
+      "theme": "运动和相互作用",
+      "topic": "电和磁",
+      "goal": "电流的磁效应、螺线管外场方向与电磁铁",
+      "lessons": [
+        "P20.2",
+        "P20.3"
+      ]
+    },
+    {
+      "id": "2.4.4",
+      "theme": "运动和相互作用",
+      "topic": "电和磁",
+      "goal": "通电导线受力及其方向的决定因素",
+      "lessons": [
+        "P20.4",
+        "P20.5"
+      ]
+    },
+    {
+      "id": "2.4.5",
+      "theme": "运动和相互作用",
+      "topic": "电和磁",
+      "goal": "形成感应电流的条件与应用",
+      "lessons": [
+        "P20.6"
+      ]
+    },
+    {
+      "id": "2.4.6",
+      "theme": "运动和相互作用",
+      "topic": "电和磁",
+      "goal": "电磁波的速度、波长、频率与社会应用",
+      "lessons": [
+        "P4.1",
+        "P4.5",
+        "P21.1",
+        "P21.2",
+        "P21.3"
+      ]
+    },
+    {
+      "id": "3.1.1",
+      "theme": "能量",
+      "topic": "能量、能量的转化和转移",
+      "goal": "辨认生活中的能量形式",
+      "lessons": [
+        "P11.3",
+        "P14.1"
+      ]
+    },
+    {
+      "id": "3.1.2",
+      "theme": "能量",
+      "topic": "能量、能量的转化和转移",
+      "goal": "举证物体间能量转移与不同形式的转化",
+      "lessons": [
+        "P11.4",
+        "P13.3",
+        "P14.1",
+        "P18.4",
+        "P20.6"
+      ]
+    },
+    {
+      "id": "3.1.3",
+      "theme": "能量",
+      "topic": "能量、能量的转化和转移",
+      "goal": "从能量变化理解做功",
+      "lessons": [
+        "P11.1",
+        "P11.2"
+      ]
+    },
+    {
+      "id": "3.2.1",
+      "theme": "能量",
+      "topic": "机械能",
+      "goal": "动能、势能及机械能与其他能量的转化",
+      "lessons": [
+        "P11.3",
+        "P11.4"
+      ]
+    },
+    {
+      "id": "3.2.2",
+      "theme": "能量",
+      "topic": "机械能",
+      "goal": "举例说明机械功和功率",
+      "lessons": [
+        "P11.1",
+        "P11.2"
+      ]
+    },
+    {
+      "id": "3.2.3",
+      "theme": "能量",
+      "topic": "机械能",
+      "goal": "认识机械效率及提升途径",
+      "lessons": [
+        "P12.4"
+      ]
+    },
+    {
+      "id": "3.2.4",
+      "theme": "能量",
+      "topic": "机械能",
+      "goal": "机械使用与社会发展的联系",
+      "lessons": [
+        "P12.2",
+        "P12.3",
+        "P14.2"
+      ]
+    },
+    {
+      "id": "3.3.1",
+      "theme": "能量",
+      "topic": "内能",
+      "goal": "内能、热量与燃料的热值",
+      "lessons": [
+        "P13.1",
+        "P13.3",
+        "P14.3"
+      ]
+    },
+    {
+      "id": "3.3.2",
+      "theme": "能量",
+      "topic": "内能",
+      "goal": "比较比热容并解释热现象",
+      "lessons": [
+        "P13.1"
+      ]
+    },
+    {
+      "id": "3.3.3",
+      "theme": "能量",
+      "topic": "内能",
+      "goal": "热机原理及内能利用的社会意义",
+      "lessons": [
+        "P14.2",
+        "P14.4"
+      ]
+    },
+    {
+      "id": "3.4.1",
+      "theme": "能量",
+      "topic": "电磁能",
+      "goal": "用能量转化描述电源和用电器",
+      "lessons": [
+        "P15.2",
+        "P18.1",
+        "P20.4"
+      ]
+    },
+    {
+      "id": "3.4.2",
+      "theme": "能量",
+      "topic": "电磁能",
+      "goal": "电压、电流、电阻的实验关系与欧姆定律",
+      "lessons": [
+        "P15.4",
+        "P16.1",
+        "P16.3",
+        "P16.4",
+        "P17.1",
+        "P17.2",
+        "P17.3",
+        "P17.4"
+      ]
+    },
+    {
+      "id": "3.4.3",
+      "theme": "能量",
+      "topic": "电磁能",
+      "goal": "正确使用电流表与电压表",
+      "lessons": [
+        "P15.4",
+        "P16.1",
+        "P17.3",
+        "P18.2"
+      ]
+    },
+    {
+      "id": "3.4.4",
+      "theme": "能量",
+      "topic": "电磁能",
+      "goal": "电路识图、绘制和连接，验证串并联规律",
+      "lessons": [
+        "P15.2",
+        "P15.3",
+        "P15.5",
+        "P16.2",
+        "P16.4",
+        "P16.5",
+        "P17.4",
+        "P19.2"
+      ]
+    },
+    {
+      "id": "3.4.5",
+      "theme": "能量",
+      "topic": "电磁能",
+      "goal": "电功、功率及额定值与实际值",
+      "lessons": [
+        "P16.5",
+        "P18.1",
+        "P18.2",
+        "P18.3"
+      ]
+    },
+    {
+      "id": "3.4.6",
+      "theme": "能量",
+      "topic": "电磁能",
+      "goal": "验证焦耳定律并解释热效应",
+      "lessons": [
+        "P18.4"
+      ]
+    },
+    {
+      "id": "3.4.7",
+      "theme": "能量",
+      "topic": "电磁能",
+      "goal": "家庭电路组成、风险与节电",
+      "lessons": [
+        "P18.3",
+        "P19.1",
+        "P19.2",
+        "P19.3"
+      ]
+    },
+    {
+      "id": "3.5.1",
+      "theme": "能量",
+      "topic": "能量守恒",
+      "goal": "用守恒解释日常能量变化",
+      "lessons": [
+        "P11.4",
+        "P14.1"
+      ]
+    },
+    {
+      "id": "3.5.2",
+      "theme": "能量",
+      "topic": "能量守恒",
+      "goal": "从能量去向评价效率",
+      "lessons": [
+        "P12.4",
+        "P14.3",
+        "P22.3"
+      ]
+    },
+    {
+      "id": "3.5.3",
+      "theme": "能量",
+      "topic": "能量守恒",
+      "goal": "指出能量转化与转移的方向性",
+      "lessons": [
+        "P14.1",
+        "P14.3",
+        "P22.3"
+      ]
+    },
+    {
+      "id": "3.6.1",
+      "theme": "能量",
+      "topic": "能源与可持续发展",
+      "goal": "举例区分可再生和不可再生能源",
+      "lessons": [
+        "P22.1",
+        "P22.2"
+      ]
+    },
+    {
+      "id": "3.6.2",
+      "theme": "能量",
+      "topic": "能源与可持续发展",
+      "goal": "权衡核能的特点和利用问题",
+      "lessons": [
+        "P22.2"
+      ]
+    },
+    {
+      "id": "3.6.3",
+      "theme": "能量",
+      "topic": "能源与可持续发展",
+      "goal": "从能源选择说明可持续发展的必要性",
+      "lessons": [
+        "P22.1",
+        "P22.2",
+        "P22.3"
+      ]
+    },
+    {
+      "id": "4.1.1",
+      "theme": "实验探究",
+      "topic": "测量类学生必做实验",
+      "goal": "托盘天平称量",
+      "lessons": [
+        "P6.1"
+      ]
+    },
+    {
+      "id": "4.1.2",
+      "theme": "实验探究",
+      "topic": "测量类学生必做实验",
+      "goal": "固体与液体测密度",
+      "lessons": [
+        "P6.3"
+      ]
+    },
+    {
+      "id": "4.1.3",
+      "theme": "实验探究",
+      "topic": "测量类学生必做实验",
+      "goal": "用温度计测温",
+      "lessons": [
+        "P3.1"
+      ]
+    },
+    {
+      "id": "4.1.4",
+      "theme": "实验探究",
+      "topic": "测量类学生必做实验",
+      "goal": "尺测长度与表测时间",
+      "lessons": [
+        "P1.1"
+      ]
+    },
+    {
+      "id": "4.1.5",
+      "theme": "实验探究",
+      "topic": "测量类学生必做实验",
+      "goal": "运动速度测量",
+      "lessons": [
+        "P1.4"
+      ]
+    },
+    {
+      "id": "4.1.6",
+      "theme": "实验探究",
+      "topic": "测量类学生必做实验",
+      "goal": "用弹簧测力计测力",
+      "lessons": [
+        "P7.2"
+      ]
+    },
+    {
+      "id": "4.1.7",
+      "theme": "实验探究",
+      "topic": "测量类学生必做实验",
+      "goal": "电流表读数",
+      "lessons": [
+        "P15.4"
+      ]
+    },
+    {
+      "id": "4.1.8",
+      "theme": "实验探究",
+      "topic": "测量类学生必做实验",
+      "goal": "电压表读数",
+      "lessons": [
+        "P16.1"
+      ]
+    },
+    {
+      "id": "4.1.9",
+      "theme": "实验探究",
+      "topic": "测量类学生必做实验",
+      "goal": "伏安法测电阻",
+      "lessons": [
+        "P17.3"
+      ]
+    },
+    {
+      "id": "4.2.1",
+      "theme": "实验探究",
+      "topic": "探究类学生必做实验",
+      "goal": "沸腾前后水温",
+      "lessons": [
+        "P3.3"
+      ]
+    },
+    {
+      "id": "4.2.2",
+      "theme": "实验探究",
+      "topic": "探究类学生必做实验",
+      "goal": "滑动摩擦力的影响因素",
+      "lessons": [
+        "P8.3"
+      ]
+    },
+    {
+      "id": "4.2.3",
+      "theme": "实验探究",
+      "topic": "探究类学生必做实验",
+      "goal": "液体压强的影响因素",
+      "lessons": [
+        "P9.2"
+      ]
+    },
+    {
+      "id": "4.2.4",
+      "theme": "实验探究",
+      "topic": "探究类学生必做实验",
+      "goal": "浮力的影响因素",
+      "lessons": [
+        "P10.1",
+        "P10.2"
+      ]
+    },
+    {
+      "id": "4.2.5",
+      "theme": "实验探究",
+      "topic": "探究类学生必做实验",
+      "goal": "杠杆平衡",
+      "lessons": [
+        "P12.1"
+      ]
+    },
+    {
+      "id": "4.2.6",
+      "theme": "实验探究",
+      "topic": "探究类学生必做实验",
+      "goal": "反射规律",
+      "lessons": [
+        "P4.2"
+      ]
+    },
+    {
+      "id": "4.2.7",
+      "theme": "实验探究",
+      "topic": "探究类学生必做实验",
+      "goal": "平面镜成像",
+      "lessons": [
+        "P4.3"
+      ]
+    },
+    {
+      "id": "4.2.8",
+      "theme": "实验探究",
+      "topic": "探究类学生必做实验",
+      "goal": "凸透镜成像",
+      "lessons": [
+        "P5.3"
+      ]
+    },
+    {
+      "id": "4.2.9",
+      "theme": "实验探究",
+      "topic": "探究类学生必做实验",
+      "goal": "通电螺线管的外磁场方向",
+      "lessons": [
+        "P20.2"
+      ]
+    },
+    {
+      "id": "4.2.10",
+      "theme": "实验探究",
+      "topic": "探究类学生必做实验",
+      "goal": "磁场中运动导体产生感应电流的条件",
+      "lessons": [
+        "P20.6"
+      ]
+    },
+    {
+      "id": "4.2.11",
+      "theme": "实验探究",
+      "topic": "探究类学生必做实验",
+      "goal": "串并联的电流及电压规律",
+      "lessons": [
+        "P15.5",
+        "P16.2"
+      ]
+    },
+    {
+      "id": "4.2.12",
+      "theme": "实验探究",
+      "topic": "探究类学生必做实验",
+      "goal": "电流与电压、电阻的关系",
+      "lessons": [
+        "P17.1"
+      ]
+    },
+    {
+      "id": "5.1.1",
+      "theme": "跨学科实践",
+      "topic": "物理学与日常生活",
+      "goal": "发现生活问题，提出解决办法",
+      "lessons": [
+        "P2.5",
+        "P3.5",
+        "P9.4",
+        "P16.5"
+      ]
+    },
+    {
+      "id": "5.1.2",
+      "theme": "跨学科实践",
+      "topic": "物理学与日常生活",
+      "goal": "分析安全风险并提出生活改进建议",
+      "lessons": [
+        "P2.4",
+        "P5.4",
+        "P8.1",
+        "P19.1",
+        "P19.2",
+        "P19.3"
+      ]
+    },
+    {
+      "id": "5.1.3",
+      "theme": "跨学科实践",
+      "topic": "物理学与日常生活",
+      "goal": "用物理知识改进日常节能行为",
+      "lessons": [
+        "P18.3",
+        "P22.3"
+      ]
+    },
+    {
+      "id": "5.2.1",
+      "theme": "跨学科实践",
+      "topic": "物理学与工程实践",
+      "goal": "认识中国古代技术及其贡献",
+      "lessons": [
+        "P12.2",
+        "P12.3",
+        "P20.1"
+      ]
+    },
+    {
+      "id": "5.2.2",
+      "theme": "跨学科实践",
+      "topic": "物理学与工程实践",
+      "goal": "调查物理在工程中的作用",
+      "lessons": [
+        "P2.5",
+        "P5.5",
+        "P9.4",
+        "P9.5",
+        "P10.3",
+        "P10.4",
+        "P14.2",
+        "P14.4",
+        "P16.5",
+        "P19.3",
+        "P20.3",
+        "P20.5"
+      ]
+    },
+    {
+      "id": "5.2.3",
+      "theme": "跨学科实践",
+      "topic": "物理学与工程实践",
+      "goal": "解释信息技术中的物理应用",
+      "lessons": [
+        "P21.2",
+        "P21.3"
+      ]
+    },
+    {
+      "id": "5.3.1",
+      "theme": "跨学科实践",
+      "topic": "物理学与社会发展",
+      "goal": "分析能源利用如何影响社会发展",
+      "lessons": [
+        "P22.1",
+        "P22.3"
+      ]
+    },
+    {
+      "id": "5.3.2",
+      "theme": "跨学科实践",
+      "topic": "物理学与社会发展",
+      "goal": "新材料的性质、应用及社会价值",
+      "lessons": [
+        "P6.4",
+        "P16.3",
+        "P22.2"
+      ]
+    },
+    {
+      "id": "5.3.3",
+      "theme": "跨学科实践",
+      "topic": "物理学与社会发展",
+      "goal": "结合案例认识我国科技成就和社会责任",
+      "lessons": [
+        "P5.5",
+        "P21.3",
+        "P22.2"
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "number": 1,
+      "title": "实验室测温",
+      "lessons": [
+        "P3.1"
+      ],
+      "required": "4.1.3",
+      "task": "先辨量程，浸入后待示数稳定，平视读数",
+      "pitfall": "忽略零下刻度或接触杯壁",
+      "lab": "T05"
+    },
+    {
+      "number": 2,
+      "title": "晶体相变曲线",
+      "lessons": [
+        "P3.2"
+      ],
+      "required": null,
+      "task": "同时标记时间、温度和固液状态",
+      "pitfall": "把温度平台误作停止吸热",
+      "lab": null
+    },
+    {
+      "number": 3,
+      "title": "固气直接转化",
+      "lessons": [
+        "P3.4"
+      ],
+      "required": null,
+      "task": "记录固体消失或出现的位置和温度条件",
+      "pitfall": "把凝华当成凝固",
+      "lab": null
+    },
+    {
+      "number": 4,
+      "title": "水的沸腾",
+      "lessons": [
+        "P3.3"
+      ],
+      "required": "4.2.1",
+      "task": "同一气压下定时测温，标记沸腾前后气泡和温度",
+      "pitfall": "把气泡出现的第一刻当作开始沸腾",
+      "lab": "T05"
+    },
+    {
+      "number": 5,
+      "title": "蒸发快慢的比较",
+      "lessons": [
+        "P3.3"
+      ],
+      "required": null,
+      "task": "固定初量，分别比较表面积、温度和空气流动",
+      "pitfall": "一组同时更换容器和温度",
+      "lab": "T05"
+    },
+    {
+      "number": 6,
+      "title": "材料弹性对比",
+      "lessons": [
+        "P7.2"
+      ],
+      "required": null,
+      "task": "标注撤去外力前后的长度",
+      "pitfall": "只看受力时的形变",
+      "lab": "T08"
+    },
+    {
+      "number": 7,
+      "title": "磁体相互作用",
+      "lessons": [
+        "P20.1"
+      ],
+      "required": null,
+      "task": "换磁极并记录相吸或相斥",
+      "pitfall": "将吸铁当作同极吸引",
+      "lab": null
+    },
+    {
+      "number": 8,
+      "title": "材料导电性比较",
+      "lessons": [
+        "P16.3"
+      ],
+      "required": null,
+      "task": "在相同低压和几何条件下比较电流",
+      "pitfall": "把微弱电流视作严格的零",
+      "lab": "T03"
+    },
+    {
+      "number": 9,
+      "title": "材料导热表现",
+      "lessons": [
+        "P13.1"
+      ],
+      "required": null,
+      "task": "比较同尺寸材料的等距测点随时间的温度变化",
+      "pitfall": "用手感代替测量",
+      "lab": "T05"
+    },
+    {
+      "number": 10,
+      "title": "天平称量",
+      "lessons": [
+        "P6.1"
+      ],
+      "required": "4.1.1",
+      "task": "游码归零调平，记录砝码和游码，再用差量称液体",
+      "pitfall": "称量中再次调螺母",
+      "lab": "T07"
+    },
+    {
+      "number": 11,
+      "title": "同种物质的质量与体积",
+      "lessons": [
+        "P6.2"
+      ],
+      "required": null,
+      "task": "取多份同材样品，画质量对体积的图",
+      "pitfall": "横纵轴交换后还照原方式读斜率",
+      "lab": "T07"
+    },
+    {
+      "number": 12,
+      "title": "石块和盐水的密度",
+      "lessons": [
+        "P6.3"
+      ],
+      "required": "4.1.2",
+      "task": "分别用排水法和差量法，记录质量与体积原始值",
+      "pitfall": "气泡、残液和视差",
+      "lab": "T07"
+    },
+    {
+      "number": 13,
+      "title": "扩散的宏观证据",
+      "lessons": [
+        "P13.2"
+      ],
+      "required": null,
+      "task": "记录颜色分布随时间的变化",
+      "pitfall": "把大规模对流当成纯扩散",
+      "lab": null
+    },
+    {
+      "number": 14,
+      "title": "分子间隙的证据",
+      "lessons": [
+        "P13.2"
+      ],
+      "required": null,
+      "task": "比较混合前后的体积，说明类比的限度",
+      "pitfall": "把宏观颗粒空隙直接当作分子照片",
+      "lab": null
+    },
+    {
+      "number": 15,
+      "title": "分子间引力的证据",
+      "lessons": [
+        "P13.2"
+      ],
+      "required": null,
+      "task": "比较接触面状况改变时的贴合表现",
+      "pitfall": "忽略表面污染等干扰",
+      "lab": null
+    },
+    {
+      "number": 16,
+      "title": "尺量长度",
+      "lessons": [
+        "P1.1"
+      ],
+      "required": "4.1.4",
+      "task": "选择量程和分度值，用终点读数减起点，保留单位",
+      "pitfall": "把终点示数直接当长度",
+      "lab": "T04"
+    },
+    {
+      "number": 17,
+      "title": "计时练习",
+      "lessons": [
+        "P1.1"
+      ],
+      "required": "4.1.4",
+      "task": "归零、启动、停表，多周期总时长除以次数",
+      "pitfall": "遗漏分针或多算一次",
+      "lab": "T04"
+    },
+    {
+      "number": 18,
+      "title": "测小车速度",
+      "lessons": [
+        "P1.4"
+      ],
+      "required": "4.1.5",
+      "task": "同一标志点过两线才启停，记录对应路程与时间",
+      "pitfall": "全程距离配分段时间",
+      "lab": "T04"
+    },
+    {
+      "number": 19,
+      "title": "力与形变",
+      "lessons": [
+        "P7.1"
+      ],
+      "required": null,
+      "task": "比较受力前后轮廓",
+      "pitfall": "仅凭肉眼断定没有形变",
+      "lab": "T08"
+    },
+    {
+      "number": 20,
+      "title": "力与运动状态",
+      "lessons": [
+        "P7.1"
+      ],
+      "required": null,
+      "task": "逐帧标出速度大小或方向的变化",
+      "pitfall": "认为只有快慢改变才算",
+      "lab": "T04"
+    },
+    {
+      "number": 21,
+      "title": "滑动摩擦对照",
+      "lessons": [
+        "P8.3"
+      ],
+      "required": "4.2.2",
+      "task": "保持水平匀速，分别改压力和接触面，比较稳定段",
+      "pitfall": "取启动峰值",
+      "lab": "T08"
+    },
+    {
+      "number": 22,
+      "title": "测力计读数",
+      "lessons": [
+        "P7.2"
+      ],
+      "required": "4.1.6",
+      "task": "按使用方向调零，核量程，沿轴施力，稳定后读数",
+      "pitfall": "沿斜向拉测竖直力",
+      "lab": "T08"
+    },
+    {
+      "number": 23,
+      "title": "二力平衡演示",
+      "lessons": [
+        "P8.2"
+      ],
+      "required": null,
+      "task": "分别改变大小、方向和作用线，记录状态",
+      "pitfall": "把两个物体上的力配成平衡力",
+      "lab": "T08"
+    },
+    {
+      "number": 24,
+      "title": "惯性现象",
+      "lessons": [
+        "P8.1"
+      ],
+      "required": null,
+      "task": "比较小车急停前后物块相对位置",
+      "pitfall": "画出所谓惯性力作为推动力",
+      "lab": "T04"
+    },
+    {
+      "number": 25,
+      "title": "阻力与滑行",
+      "lessons": [
+        "P8.1"
+      ],
+      "required": null,
+      "task": "同一斜面同高释放，比较水平面滑行距离",
+      "pitfall": "把无阻力极限写成实测事实",
+      "lab": "T04"
+    },
+    {
+      "number": 26,
+      "title": "杠杆平衡条件",
+      "lessons": [
+        "P12.1"
+      ],
+      "required": "4.2.5",
+      "task": "先调平，取多组力和垂直力臂，比较两侧乘积",
+      "pitfall": "只用一组对称钩码",
+      "lab": "T10"
+    },
+    {
+      "number": 27,
+      "title": "压力作用效果",
+      "lessons": [
+        "P9.1"
+      ],
+      "required": null,
+      "task": "同海绵，改面积或压力，比较凹陷",
+      "pitfall": "把不同软硬材料放在一起比",
+      "lab": "T09"
+    },
+    {
+      "number": 28,
+      "title": "容器侧壁受压",
+      "lessons": [
+        "P9.2"
+      ],
+      "required": null,
+      "task": "观察侧面膜片不同深度的形变",
+      "pitfall": "忽视深度改变",
+      "lab": "T09"
+    },
+    {
+      "number": 29,
+      "title": "液体内部各方向受压",
+      "lessons": [
+        "P9.2"
+      ],
+      "required": null,
+      "task": "保持中心深度不变，旋转探头",
+      "pitfall": "旋转时同时上下移动",
+      "lab": "T09"
+    },
+    {
+      "number": 30,
+      "title": "液体压强对照",
+      "lessons": [
+        "P9.2"
+      ],
+      "required": "4.2.3",
+      "task": "检查压强计，分别改深度和液体密度，记录高度差",
+      "pitfall": "把探头离底距离当深度",
+      "lab": "T09"
+    },
+    {
+      "number": 31,
+      "title": "浮力的成因",
+      "lessons": [
+        "P10.1"
+      ],
+      "required": null,
+      "task": "在规则浸没物体上合成上下表面的压力",
+      "pitfall": "只比较压强而漏掉面积",
+      "lab": "T02"
+    },
+    {
+      "number": 32,
+      "title": "影响浮力的变量",
+      "lessons": [
+        "P10.1"
+      ],
+      "required": "4.2.4",
+      "task": "用示数差比较排液量和液体密度，再做全浸后的深度对照",
+      "pitfall": "接触底部或把浸入深度与排液体积混淆",
+      "lab": "T02"
+    },
+    {
+      "number": 33,
+      "title": "发声体振动",
+      "lessons": [
+        "P2.1"
+      ],
+      "required": null,
+      "task": "比较发声与止声时小球的反应",
+      "pitfall": "把放大振动的小球当作主声源",
+      "lab": null
+    },
+    {
+      "number": 34,
+      "title": "传播介质",
+      "lessons": [
+        "P2.1"
+      ],
+      "required": null,
+      "task": "分开记录声源是否振动和传声效果",
+      "pitfall": "忽略固体支架也能传声",
+      "lab": null
+    },
+    {
+      "number": 35,
+      "title": "区分声音特征",
+      "lessons": [
+        "P2.2"
+      ],
+      "required": null,
+      "task": "比较相同时间窗的频率、振幅和波形，配合真实发声观察",
+      "pitfall": "把音调高当成响度大",
+      "lab": null
+    },
+    {
+      "number": 36,
+      "title": "镜面反射",
+      "lessons": [
+        "P4.2"
+      ],
+      "required": "4.2.6",
+      "task": "沿法线量角，多角度取值，折板验共面，逆向再检验",
+      "pitfall": "从镜面量角",
+      "lab": "T06"
+    },
+    {
+      "number": 37,
+      "title": "光的折射路径",
+      "lessons": [
+        "P4.4"
+      ],
+      "required": null,
+      "task": "在两种入射方向下分别标角，加入垂直入射",
+      "pitfall": "认为光进入新介质必然偏折",
+      "lab": "T06"
+    },
+    {
+      "number": 38,
+      "title": "平面镜物像关系",
+      "lessons": [
+        "P4.3"
+      ],
+      "required": "4.2.7",
+      "task": "竖直薄玻璃板，用等大物替代定位，多次量距并用屏验证",
+      "pitfall": "没有消除视差",
+      "lab": "T06"
+    },
+    {
+      "number": 39,
+      "title": "凸透镜物像关系",
+      "lessons": [
+        "P5.3"
+      ],
+      "required": "4.2.8",
+      "task": "调共轴，跨越 f 和 2f 取点，记屏上实像或透镜观察结果",
+      "pitfall": "把光屏超程误判为虚像",
+      "lab": "T01"
+    },
+    {
+      "number": 40,
+      "title": "简易相机",
+      "lessons": [
+        "P5.2"
+      ],
+      "required": null,
+      "task": "移动镜头对焦，比较远景与近景的像",
+      "pitfall": "忽略镜头到屏的距离",
+      "lab": "T01"
+    },
+    {
+      "number": 41,
+      "title": "眼睛的光学矫正",
+      "lessons": [
+        "P5.4"
+      ],
+      "required": null,
+      "task": "标出视网膜位置，再换镜片比较像的位置",
+      "pitfall": "混淆会聚镜和发散镜",
+      "lab": "T01"
+    },
+    {
+      "number": 42,
+      "title": "白光分解",
+      "lessons": [
+        "P4.5"
+      ],
+      "required": null,
+      "task": "记录不同色光通过棱镜后的偏折",
+      "pitfall": "认为玻璃染出了颜色",
+      "lab": null
+    },
+    {
+      "number": 43,
+      "title": "色光合成",
+      "lessons": [
+        "P4.5"
+      ],
+      "required": null,
+      "task": "改变三色光强度，记录叠加区颜色",
+      "pitfall": "将色光混合等同于颜料混合",
+      "lab": null
+    },
+    {
+      "number": 44,
+      "title": "摩擦起电",
+      "lessons": [
+        "P15.1"
+      ],
+      "required": null,
+      "task": "检验两材料分离后的电性，比较净电荷",
+      "pitfall": "认为摩擦凭空产生电荷",
+      "lab": null
+    },
+    {
+      "number": 45,
+      "title": "磁场的方向和分布",
+      "lessons": [
+        "P20.1"
+      ],
+      "required": null,
+      "task": "用铁屑看分布，小磁针判方向",
+      "pitfall": "把磁感线视为真实物质",
+      "lab": "T11"
+    },
+    {
+      "number": 46,
+      "title": "电流周围的磁场",
+      "lessons": [
+        "P20.2"
+      ],
+      "required": null,
+      "task": "通断电和反向对比小磁针偏转",
+      "pitfall": "忽略地磁本底",
+      "lab": "T11"
+    },
+    {
+      "number": 47,
+      "title": "螺线管外场",
+      "lessons": [
+        "P20.2"
+      ],
+      "required": "4.2.9",
+      "task": "绕向不变先换电流方向，再换绕向，标小磁针 N 极",
+      "pitfall": "两变量同时反转后下单因素结论",
+      "lab": "T11"
+    },
+    {
+      "number": 48,
+      "title": "磁场对通电导体的力",
+      "lessons": [
+        "P20.4"
+      ],
+      "required": null,
+      "task": "固定磁场反接电流，再只换磁极，记录运动方向",
+      "pitfall": "把受力方向等同于电流方向",
+      "lab": "T12"
+    },
+    {
+      "number": 49,
+      "title": "直流电动机模型",
+      "lessons": [
+        "P20.5"
+      ],
+      "required": null,
+      "task": "给出换向或间歇接触的结构和转动证据",
+      "pitfall": "未区分两种模型结构",
+      "lab": "T12"
+    },
+    {
+      "number": 50,
+      "title": "产生感应电流的条件",
+      "lessons": [
+        "P20.6"
+      ],
+      "required": "4.2.10",
+      "task": "闭合与断开、平行与切割、正反运动分别测指针",
+      "pitfall": "只比较运动与静止",
+      "lab": "T12"
+    },
+    {
+      "number": 51,
+      "title": "直流发电机模型",
+      "lessons": [
+        "P20.6"
+      ],
+      "required": null,
+      "task": "剖开换向结构，记录外电路电流方向",
+      "pitfall": "混淆换向器与滑环",
+      "lab": "T12"
+    },
+    {
+      "number": 52,
+      "title": "内能驱动机械运动",
+      "lessons": [
+        "P14.2"
+      ],
+      "required": null,
+      "task": "标注膨胀做功区间与能量流向",
+      "pitfall": "把所有内能都计为输出",
+      "lab": null
+    },
+    {
+      "number": 53,
+      "title": "机械能转向内能",
+      "lessons": [
+        "P13.3"
+      ],
+      "required": null,
+      "task": "对照摩擦前后的温度与运动状态",
+      "pitfall": "误以为能量凭空消失",
+      "lab": null
+    },
+    {
+      "number": 54,
+      "title": "电能带动机械运动",
+      "lessons": [
+        "P20.4"
+      ],
+      "required": null,
+      "task": "记录电动机输入与转动现象",
+      "pitfall": "忽略发热与损耗",
+      "lab": "T12"
+    },
+    {
+      "number": 55,
+      "title": "电能引起发热",
+      "lessons": [
+        "P18.4"
+      ],
+      "required": null,
+      "task": "比较相同时间内通电和未通电元件温升",
+      "pitfall": "混用温度和热量",
+      "lab": null
+    },
+    {
+      "number": 56,
+      "title": "动能和势能转化",
+      "lessons": [
+        "P11.4"
+      ],
+      "required": null,
+      "task": "追踪摆球高度和速度的极值",
+      "pitfall": "将最低点速度标为零",
+      "lab": null
+    },
+    {
+      "number": 57,
+      "title": "测简单机械效率",
+      "lessons": [
+        "P12.4"
+      ],
+      "required": null,
+      "task": "分别量 G、h、F、s，匀速时求 Gh/(Fs)",
+      "pitfall": "忽略绳端实际路程",
+      "lab": null
+    },
+    {
+      "number": 58,
+      "title": "吸热、质量与温升",
+      "lessons": [
+        "P13.1"
+      ],
+      "required": null,
+      "task": "同种物质和相同加热条件，比较质量与温升",
+      "pitfall": "未经说明将耗电量全部当成吸热量",
+      "lab": "T05"
+    },
+    {
+      "number": 59,
+      "title": "观察热机循环",
+      "lessons": [
+        "P14.2"
+      ],
+      "required": null,
+      "task": "记录气门、活塞、曲轴和能量变化",
+      "pitfall": "把每个冲程都当成输出冲程",
+      "lab": null
+    },
+    {
+      "number": 60,
+      "title": "验证电流的两个关系",
+      "lessons": [
+        "P17.1"
+      ],
+      "required": "4.2.12",
+      "task": "分定阻和定压两轮，换阻后回调电压，分别绘图",
+      "pitfall": "将电源电压当作电阻两端电压",
+      "lab": "T03"
+    },
+    {
+      "number": 61,
+      "title": "测量电流",
+      "lessons": [
+        "P15.4"
+      ],
+      "required": "4.1.7",
+      "task": "辨量程和极性，串入待测支路，稳定后读数",
+      "pitfall": "电流表跨接电源",
+      "lab": "T03"
+    },
+    {
+      "number": 62,
+      "title": "测量电压",
+      "lessons": [
+        "P16.1"
+      ],
+      "required": "4.1.8",
+      "task": "先选两端节点，判断量程与极性，并联读数",
+      "pitfall": "测量点与目标支路不符",
+      "lab": "T03"
+    },
+    {
+      "number": 63,
+      "title": "连接两种电路",
+      "lessons": [
+        "P15.3"
+      ],
+      "required": null,
+      "task": "按图连线后对照开关控制范围",
+      "pitfall": "凭外观判断拓扑",
+      "lab": "T03"
+    },
+    {
+      "number": 64,
+      "title": "伏安法测未知电阻",
+      "lessons": [
+        "P17.3"
+      ],
+      "required": "4.1.9",
+      "task": "调节并对同一元件成对读取 U、I，再算电阻",
+      "pitfall": "把不同工作状态的两个读数配对",
+      "lab": "T03"
+    },
+    {
+      "number": 65,
+      "title": "串并联电流与电压",
+      "lessons": [
+        "P15.5",
+        "P16.2"
+      ],
+      "required": "4.2.11",
+      "task": "更换不等值电阻，记录干支路电流与各段电压，两套电路都测",
+      "pitfall": "只测两个相同元件便推广",
+      "lab": "T03"
+    },
+    {
+      "number": 66,
+      "title": "电流热效应的因素",
+      "lessons": [
+        "P18.4"
+      ],
+      "required": null,
+      "task": "保持两项不变，分别考察电流、电阻和时间",
+      "pitfall": "电阻改变时未控制电流",
+      "lab": null
+    },
+    {
+      "number": 67,
+      "title": "家庭用电的低压模拟",
+      "lessons": [
+        "P19.2"
+      ],
+      "required": null,
+      "task": "在低压等效情境辨识保护作用与错误状态",
+      "pitfall": "把等效图当作市电施工图",
+      "lab": null
+    },
+    {
+      "number": 68,
+      "title": "新能源装置设计",
+      "lessons": [
+        "P22.2"
+      ],
+      "required": null,
+      "task": "设计小型光伏模型，比较光照、输出与负载",
+      "pitfall": "只看空载电压推断可用功率",
+      "lab": null
+    }
+  ],
+  "labs": [
+    {
+      "id": "T01",
+      "name": "凸透镜光具座",
+      "batch": "首批",
+      "leadLesson": "P5.3",
+      "view": "实物台与正交光路",
+      "control": "焦距、物距、屏位、共轴偏差",
+      "task": "读标尺并找最清晰像，切换从透镜后观察",
+      "test": "f=10 cm，u=30 cm，v=15 cm，倒立缩小。u=f 时无有限像",
+      "assets": "镜架、滑轨、屏、成像投影、光线",
+      "required": [
+        "4.2.8"
+      ],
+      "lessons": [
+        "P5.3"
+      ],
+      "firstTask": "用五种物距找像，解释光屏不成清晰像的原因",
+      "extensions": [
+        40,
+        41
+      ]
+    },
+    {
+      "id": "T02",
+      "name": "浮力与排液",
+      "batch": "首批",
+      "leadLesson": "P10.1",
+      "view": "三维水槽与剖面",
+      "control": "浸入体积、位置、液体密度、物体质量",
+      "task": "空气和液体中示数做差，和排液重比较",
+      "test": "g=10 N/kg，水中排开 100 cm³ 时浮力为 1 N。全浸后增加深度浮力不变",
+      "assets": "测力计、水面裁切、溢水杯、受力箭头",
+      "required": [
+        "4.2.4"
+      ],
+      "lessons": [
+        "P10.1",
+        "P10.2"
+      ],
+      "firstTask": "锁定水和圆柱，区分入水过程与全浸后下移，再换液体",
+      "extensions": [
+        31
+      ]
+    },
+    {
+      "id": "T03",
+      "name": "低压直流电路",
+      "batch": "首批",
+      "leadLesson": "P17.1",
+      "view": "实物接线与原理图",
+      "control": "被测电阻、滑片、接点、量程",
+      "task": "同一电路切换两种表示，采集定阻与定压两组数据",
+      "test": "定阻 10 Ω，端压 2 V 时电流 0.20 A。换为 20 Ω 并恢复 2 V 后为 0.10 A",
+      "assets": "电表、端子、故障检查、数据表",
+      "required": [
+        "4.1.7",
+        "4.1.8",
+        "4.1.9",
+        "4.2.11",
+        "4.2.12"
+      ],
+      "lessons": [
+        "P15.4",
+        "P15.5",
+        "P16.1",
+        "P16.2",
+        "P17.1",
+        "P17.3"
+      ],
+      "firstTask": "只用受限接线和定值电阻，分别保持电阻或电压不变",
+      "extensions": [
+        8,
+        63
+      ]
+    },
+    {
+      "id": "T04",
+      "name": "尺表与斜面小车",
+      "batch": "第二批",
+      "leadLesson": "P1.1",
+      "view": "俯视标尺与三维轨道",
+      "control": "刻度、起点、计时门、坡度",
+      "task": "手动计时与参考计时比误差，按同段求速度",
+      "test": "0.60 m 用 1.50 s，均速 0.40 m/s。起始刻度改变不影响长度差",
+      "assets": "尺、秒表、回看、路程图",
+      "required": [
+        "4.1.4",
+        "4.1.5"
+      ],
+      "lessons": [
+        "P1.1",
+        "P1.4"
+      ],
+      "extensions": [
+        20,
+        24,
+        25
+      ]
+    },
+    {
+      "id": "T05",
+      "name": "测温与沸腾",
+      "batch": "第二批",
+      "leadLesson": "P3.1",
+      "view": "可放大仪表与温度图",
+      "control": "热源功率、起温、外压、测温位置",
+      "task": "读数后落点，对照不同阶段的水温和气泡",
+      "test": "标准大气压下纯水稳定沸腾约 100 ℃，功率增加不应抬高平台",
+      "assets": "温度计、定时采样、相态示意",
+      "required": [
+        "4.1.3",
+        "4.2.1"
+      ],
+      "lessons": [
+        "P3.1",
+        "P3.3"
+      ],
+      "extensions": [
+        5,
+        9,
+        58
+      ]
+    },
+    {
+      "id": "T06",
+      "name": "反射与平面镜",
+      "batch": "第二批",
+      "leadLesson": "P4.2",
+      "view": "折页板与俯视作图",
+      "control": "入射角、纸板角度、物体和替代物位置",
+      "task": "量角验共面，换玻璃板测物距像距",
+      "test": "入射角 35° 对应反射角 35°。物距 8 cm 时虚像在镜后 8 cm",
+      "assets": "角度尺、法线、虚线延长、视角",
+      "required": [
+        "4.2.6",
+        "4.2.7"
+      ],
+      "lessons": [
+        "P4.2",
+        "P4.3"
+      ],
+      "extensions": [
+        37
+      ]
+    },
+    {
+      "id": "T07",
+      "name": "质量与密度",
+      "batch": "第二批",
+      "leadLesson": "P6.1",
+      "view": "天平与量筒近景",
+      "control": "游码、平衡螺母、砝码、液体量、样品",
+      "task": "用差量法称液体，测石块排水体积",
+      "test": "54 g 石块排水 20 cm³，密度 2.7 g/cm³。未调平时提示原因",
+      "assets": "天平、量筒、液面、读数放大",
+      "required": [
+        "4.1.1",
+        "4.1.2"
+      ],
+      "lessons": [
+        "P6.1",
+        "P6.3"
+      ],
+      "extensions": [
+        11
+      ]
+    },
+    {
+      "id": "T08",
+      "name": "测力与滑动摩擦",
+      "batch": "第二批",
+      "leadLesson": "P7.2",
+      "view": "侧视实验台与力时图",
+      "control": "量程、砝码、接触面、牵引速度",
+      "task": "调零后水平牵引，圈选匀速段读力",
+      "test": "理想匀速，水平拉力 1.5 N 对应滑动摩擦力 1.5 N。加速段不允许直接等同",
+      "assets": "弹簧、测力计、稳定段选择",
+      "required": [
+        "4.1.6",
+        "4.2.2"
+      ],
+      "lessons": [
+        "P7.2",
+        "P8.3"
+      ],
+      "extensions": [
+        6,
+        19,
+        23
+      ]
+    },
+    {
+      "id": "T09",
+      "name": "液体压强",
+      "batch": "第三批",
+      "leadLesson": "P9.2",
+      "view": "剖面水槽与压强计",
+      "control": "液体、探头深度和朝向",
+      "task": "比较 U 形管液面差，读探头到液面的竖直距离",
+      "test": "g=10 N/kg，水深 0.10 m 处表压 1000 Pa，同深转动探头不变",
+      "assets": "水槽、探头、双液面差",
+      "required": [
+        "4.2.3"
+      ],
+      "lessons": [
+        "P9.2"
+      ],
+      "extensions": [
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "id": "T10",
+      "name": "杠杆平衡",
+      "batch": "第三批",
+      "leadLesson": "P12.1",
+      "view": "三维器材与平面作图",
+      "control": "钩码、挂点、支点、施力方向",
+      "task": "调平后作垂线，记录多组平衡力臂",
+      "test": "两侧 2 N×15 cm 与 3 N×10 cm，方向使转动趋势相反时平衡",
+      "assets": "吸附点、垂线、角度和力",
+      "required": [
+        "4.2.5"
+      ],
+      "lessons": [
+        "P12.1"
+      ],
+      "extensions": []
+    },
+    {
+      "id": "T11",
+      "name": "通电螺线管",
+      "batch": "第三批",
+      "leadLesson": "P20.2",
+      "view": "三维线圈与小磁针",
+      "control": "电流方向、绕向、探针位置",
+      "task": "小磁针逐点取向，验证外部磁场，切换磁感线",
+      "test": "只反转电流则两极互换。忽略地磁时，同时反转绕向和电流则两极不变",
+      "assets": "线圈、磁针、方向场",
+      "required": [
+        "4.2.9"
+      ],
+      "lessons": [
+        "P20.2"
+      ],
+      "extensions": [
+        45,
+        46
+      ]
+    },
+    {
+      "id": "T12",
+      "name": "电磁感应",
+      "batch": "第三批",
+      "leadLesson": "P20.6",
+      "view": "三维磁极与电流计",
+      "control": "回路开合、方向、速度、磁极",
+      "task": "移动直导体，记录偏转、零点和反向",
+      "test": "简单导轨回路中沿磁场移动不偏转。切割方向反转则偏转反向，开路无持续电流",
+      "assets": "导轨、线框、检流计、回放",
+      "required": [
+        "4.2.10"
+      ],
+      "lessons": [
+        "P20.6"
+      ],
+      "extensions": [
+        48,
+        49,
+        51,
+        54
+      ]
+    }
+  ]
+}
