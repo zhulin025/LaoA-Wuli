@@ -1,6 +1,12 @@
 # 物理实验室 · LaoA-Wuli
 
-[打开物理实验室](https://wuli.liuwa.xyz/) · [初中实验](https://wuli.liuwa.xyz/?activities) · [高中实验](https://wuli.liuwa.xyz/?activities=high) · [离线单文件](https://wuli.liuwa.xyz/物理实验室.html) · [MIT](./LICENSE)
+## [⬇ 下载 Windows 免安装版（ZIP）](https://github.com/zhulin025/LaoA-Wuli/releases/latest/download/LaoA-Wuli-Windows.zip)
+
+**上课用三步就够了**　下载 ZIP → 右键选「全部解压」→ 双击「物理实验室.html」。
+
+解压后可断网使用，也可以拷到 U 盘带进教室。无需安装 Node.js。若双击后显示源代码，请右键选择「打开方式」，用 Edge 等现代浏览器打开。三维视图需要 WebGL 2。
+
+[查看发布版本](https://github.com/zhulin025/LaoA-Wuli/releases/latest) · [下载源码](https://github.com/zhulin025/LaoA-Wuli/archive/refs/heads/main.zip) · [打开物理实验室](https://wuli.liuwa.xyz/) · [初中实验](https://wuli.liuwa.xyz/?activities) · [高中实验](https://wuli.liuwa.xyz/?activities=high) · [离线单文件](https://wuli.liuwa.xyz/物理实验室.html) · [MIT](./LICENSE)
 
 在浏览器中转动仪器、观察内部结构、改变实验条件并记录数据。项目基于 Three.js 和 Vite，覆盖初中和高中九册物理课序，支持电脑、平板和手机。
 
@@ -12,9 +18,13 @@
 | 高中 | 191 | 174 | 90 | 455 |
 | 合计 | 378 | 341 | 169 | 888 |
 
-## 快速开始
+## 从源码运行
 
-使用 Node.js 24 和 npm，在项目根目录执行以下命令。
+**Windows 一键启动**　通过 GitHub 的「Code → Download ZIP」下载的是开发源码。完整解压后，先安装 [Node.js 24（含 npm）](https://nodejs.org/zh-cn/download)，再双击根目录的 `一键启动.bat`。脚本会检查环境，首次运行时联网安装依赖，随后启动本地服务并打开浏览器。使用期间保留命令窗口，关闭窗口即可停止服务。如果浏览器没有自动打开，请访问窗口中 Local 显示的网址。
+
+源码里的 `index.html` 需要本地服务。只想使用课件时，请直接下载上面的免安装版。
+
+**手动启动**　使用 Node.js 24 和 npm，在项目根目录执行以下命令。
 
 ```sh
 npm ci
@@ -27,6 +37,7 @@ npm run dev
 | --- | --- |
 | `npm test` | 验证课节映射、物理计算、模型和全部活动流程 |
 | `npm run build` | 生成静态站点与可直接拷贝的 `dist/物理实验室.html` |
+| `python scripts/windows-package.py` | 维护者在构建后运行，使用 Python 3 将课件、说明和许可打包为 `outputs/LaoA-Wuli-Windows.zip` |
 | `npm run preview` | 本地预览构建后的静态站点 |
 | `npm run docs` | 在 `outputs/` 生成课程、实验活动、模型和部件索引 |
 
